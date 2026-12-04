@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T05:23:58+00:00",
+  "generated_at": "2026-12-04T08:53:41+00:00",
   "overall": "green",
   "repos": [
     {
@@ -141,28 +141,28 @@
       "health": "green",
       "workflows": [
         {
-          "name": "Scheduled",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47165215249",
-          "updated_at": "2026-12-03T17:42:15Z"
-        },
-        {
           "name": "Push on main",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47141971670",
-          "updated_at": "2026-12-03T15:44:15Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47273729238",
+          "updated_at": "2026-12-04T05:25:59Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47141969812",
-          "updated_at": "2026-12-03T15:44:09Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47273728994",
+          "updated_at": "2026-12-04T05:25:56Z"
+        },
+        {
+          "name": "Scheduled",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47165215249",
+          "updated_at": "2026-12-03T17:42:15Z"
         }
       ]
     },
@@ -197,8 +197,8 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/47273430223",
-          "updated_at": "2026-12-04T05:22:55Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/47301415703",
+          "updated_at": "2026-12-04T08:53:03Z"
         },
         {
           "name": "kuro-rules-guard",
