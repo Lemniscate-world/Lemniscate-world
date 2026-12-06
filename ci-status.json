@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T06:17:53+00:00",
+  "generated_at": "2026-12-06T13:44:56+00:00",
   "overall": "green",
   "repos": [
     {
@@ -145,16 +145,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47584833465",
-          "updated_at": "2026-12-05T23:54:27Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47617212329",
+          "updated_at": "2026-12-06T06:18:44Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47584832792",
-          "updated_at": "2026-12-05T23:54:21Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47617211238",
+          "updated_at": "2026-12-06T06:18:37Z"
         },
         {
           "name": "Scheduled",
@@ -197,8 +197,16 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/47617136058",
-          "updated_at": "2026-12-06T06:17:09Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/47656649179",
+          "updated_at": "2026-12-06T13:43:39Z"
+        },
+        {
+          "name": "kuro-rules-guard",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/47650968705",
+          "updated_at": "2026-12-06T12:44:44Z"
         },
         {
           "name": "Kuro Rules Compliance",
@@ -207,14 +215,6 @@
           "attempt": 1,
           "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/47544555301",
           "updated_at": "2026-12-05T16:53:00Z"
-        },
-        {
-          "name": "kuro-rules-guard",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/47521430824",
-          "updated_at": "2026-12-05T12:46:39Z"
         }
       ]
     }

@@ -112,20 +112,20 @@ Active progress across 15 organizational nodes under **[LambdaSection](https://g
 # Skills & Computer Languages
 
 <!-- KURO-SKILLS:START -->
-_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-05_
+_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-06_
 
-- **Python** `██████░░░░` **60%** — 17 repo(s) · 59 commits 90j · CI 100% vert
-- **GitHub Actions** 🆕 `████░░░░░░` **35%** — 17 repo(s) · 60 commits 90j · CI 100% vert
-- **TypeScript** `████░░░░░░` **35%** — 5 repo(s) · 20 commits 90j · CI 100% vert
-- **CSS** `██░░░░░░░░` **25%** — 8 repo(s) · 30 commits 90j · CI 100% vert
+- **Python** `██████░░░░` **60%** — 17 repo(s) · 58 commits 90j · CI 100% vert
+- **GitHub Actions** 🆕 `████░░░░░░` **35%** — 17 repo(s) · 59 commits 90j · CI 100% vert
+- **TypeScript** `████░░░░░░` **35%** — 5 repo(s) · 19 commits 90j · CI 100% vert
+- **CSS** `██░░░░░░░░` **25%** — 8 repo(s) · 29 commits 90j · CI 100% vert
 - **HTML** `██░░░░░░░░` **25%** — 8 repo(s) · 23 commits 90j · CI 100% vert
 - **Pytest** `██░░░░░░░░` **25%** — 7 repo(s) · 24 commits 90j · CI 100% vert
-- **JavaScript** `██░░░░░░░░` **20%** — 5 repo(s) · 28 commits 90j · CI 100% vert
+- **JavaScript** `██░░░░░░░░` **20%** — 5 repo(s) · 27 commits 90j · CI 100% vert
 - **PyTorch** `██░░░░░░░░` **20%** — 5 repo(s) · 21 commits 90j · CI 100% vert
-- **PowerShell** `██░░░░░░░░` **20%** — 4 repo(s) · 35 commits 90j · CI 100% vert
-- **Rust** `██░░░░░░░░` **20%** — 4 repo(s) · 28 commits 90j · CI 100% vert
-- **Vite** `██░░░░░░░░` **20%** — 4 repo(s) · 19 commits 90j · CI 100% vert
-- **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 35 commits 90j · CI 100% vert
+- **PowerShell** `██░░░░░░░░` **20%** — 4 repo(s) · 34 commits 90j · CI 100% vert
+- **Rust** `██░░░░░░░░` **20%** — 4 repo(s) · 27 commits 90j · CI 100% vert
+- **Vite** `██░░░░░░░░` **20%** — 4 repo(s) · 18 commits 90j · CI 100% vert
+- **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 34 commits 90j · CI 100% vert
 - **LangChain** `██░░░░░░░░` **20%** — 2 repo(s) · 9 commits 90j
 - **NumPy** `██░░░░░░░░` **20%** — 2 repo(s) · 17 commits 90j · CI 100% vert
 - **Transformers** `██░░░░░░░░` **20%** — 2 repo(s) · 8 commits 90j
@@ -264,7 +264,7 @@ Always More is coming soon ...
 
 ## Intégration continue — état des repos
 
-Scan du 2026-12-06T06:17:53+00:00 · **23/24 checks verts** · 12 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
+Scan du 2026-12-06T13:44:56+00:00 · **23/24 checks verts** · 12 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
 
 | Repo | CI | Détail |
 |------|----|--------|
