@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:56:39+00:00",
+  "generated_at": "2026-12-08T15:43:43+00:00",
   "overall": "red",
   "repos": [
     {
@@ -18,9 +18,9 @@
           "name": "release-please",
           "status": "completed",
           "conclusion": "failure",
-          "attempt": 1,
+          "attempt": 2,
           "url": "https://github.com/Lemniscate-world/Horcruxe-Labs/actions/runs/47887230940",
-          "updated_at": "2026-12-07T18:09:46Z"
+          "updated_at": "2026-12-08T04:56:55Z"
         },
         {
           "name": "research-guardrails",
@@ -175,16 +175,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47860952078",
-          "updated_at": "2026-12-07T16:01:07Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47990387651",
+          "updated_at": "2026-12-08T04:57:34Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47860950524",
-          "updated_at": "2026-12-07T16:00:56Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/47990386779",
+          "updated_at": "2026-12-08T04:57:28Z"
         },
         {
           "name": "Scheduled",
@@ -227,8 +227,16 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/47990289605",
-          "updated_at": "2026-12-08T04:56:00Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/48096798197",
+          "updated_at": "2026-12-08T15:42:18Z"
+        },
+        {
+          "name": "kuro-rules-guard",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/48088257321",
+          "updated_at": "2026-12-08T15:00:58Z"
         },
         {
           "name": "Kuro Rules Compliance",
@@ -237,14 +245,6 @@
           "attempt": 1,
           "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/47923706440",
           "updated_at": "2026-12-07T21:30:57Z"
-        },
-        {
-          "name": "kuro-rules-guard",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/47841927196",
-          "updated_at": "2026-12-07T14:26:46Z"
         }
       ]
     }
@@ -266,8 +266,8 @@
     {
       "repo": "Lemniscate-world/Horcruxe-Labs",
       "workflow": "release-please",
-      "action": "rerun_triggered",
-      "detail": "relance jobs échoués (run 47887230940, tentative 1)"
+      "action": "issue_opened",
+      "detail": "issue #1"
     }
   ]
 }
