@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:56:02+00:00",
+  "generated_at": "2026-12-10T22:06:01+00:00",
   "overall": "red",
   "repos": [
     {
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "name": "Lemniscate-world/Lemniscate-world",
+      "name": "LambdaSection/TokenWise",
       "health": "green",
       "workflows": [
         {
@@ -189,24 +189,38 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/48607194376",
-          "updated_at": "2026-12-10T17:42:09Z"
-        },
+          "url": "https://github.com/LambdaSection/TokenWise/actions/runs/48657788181",
+          "updated_at": "2026-12-10T22:02:03Z"
+        }
+      ]
+    },
+    {
+      "name": "Lemniscate-world/Lemniscate-world",
+      "health": "green",
+      "workflows": [
         {
           "name": "Push on main",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/48483023523",
-          "updated_at": "2026-12-10T05:54:34Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/48634250932",
+          "updated_at": "2026-12-10T19:58:14Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/48483022553",
-          "updated_at": "2026-12-10T05:54:25Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/48634250034",
+          "updated_at": "2026-12-10T19:58:15Z"
+        },
+        {
+          "name": "Scheduled",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/48607194376",
+          "updated_at": "2026-12-10T17:42:09Z"
         }
       ]
     },
@@ -241,8 +255,8 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/48633686384",
-          "updated_at": "2026-12-10T19:54:38Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/48658545458",
+          "updated_at": "2026-12-10T22:05:21Z"
         },
         {
           "name": "kuro-rules-guard",
@@ -272,8 +286,7 @@
     "LambdaSection/Metatron",
     "LambdaSection/NeuralPaper",
     "LambdaSection/Odin",
-    "LambdaSection/Sugar",
-    "LambdaSection/TokenWise"
+    "LambdaSection/Sugar"
   ],
   "actions": [
     {
