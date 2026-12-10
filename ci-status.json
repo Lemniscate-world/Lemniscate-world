@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:06:09+00:00",
+  "generated_at": "2026-12-10T05:53:40+00:00",
   "overall": "red",
   "repos": [
     {
@@ -33,6 +33,20 @@
       ]
     },
     {
+      "name": "LambdaSection/Datalint",
+      "health": "green",
+      "workflows": [
+        {
+          "name": "Scheduled",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/Datalint/actions/runs/48381568775",
+          "updated_at": "2026-12-09T19:05:38Z"
+        }
+      ]
+    },
+    {
       "name": "LambdaSection/NeuralDBG",
       "health": "green",
       "workflows": [
@@ -41,16 +55,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/48149548145",
-          "updated_at": "2026-12-08T20:04:59Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/48427607057",
+          "updated_at": "2026-12-09T23:09:26Z"
         },
         {
           "name": "Validation Pipeline (R108)",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/48123178657",
-          "updated_at": "2026-12-08T17:52:31Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/48394901941",
+          "updated_at": "2026-12-09T20:14:12Z"
         },
         {
           "name": "Code Quality: Scheduled",
@@ -175,16 +189,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/48334557766",
-          "updated_at": "2026-12-09T15:18:53Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/48370003368",
+          "updated_at": "2026-12-09T18:08:30Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/48334556144",
-          "updated_at": "2026-12-09T15:18:49Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/48370002290",
+          "updated_at": "2026-12-09T18:08:23Z"
         },
         {
           "name": "Scheduled",
@@ -227,8 +241,16 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/48369425814",
-          "updated_at": "2026-12-09T18:04:48Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/48482925329",
+          "updated_at": "2026-12-10T05:53:02Z"
+        },
+        {
+          "name": "Kuro Rules Compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/48427904512",
+          "updated_at": "2026-12-09T23:11:13Z"
         },
         {
           "name": "kuro-rules-guard",
@@ -237,14 +259,6 @@
           "attempt": 1,
           "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/48362311946",
           "updated_at": "2026-12-09T17:30:01Z"
-        },
-        {
-          "name": "Kuro Rules Compliance",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/48149686045",
-          "updated_at": "2026-12-08T20:05:39Z"
         }
       ]
     }
@@ -254,7 +268,6 @@
     "LambdaSection/Astral",
     "LambdaSection/Automatons",
     "LambdaSection/Cesium",
-    "LambdaSection/Datalint",
     "LambdaSection/Logos",
     "LambdaSection/Metatron",
     "LambdaSection/NeuralPaper",
