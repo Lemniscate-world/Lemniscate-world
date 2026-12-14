@@ -112,7 +112,7 @@ Active progress across 15 organizational nodes under **[LambdaSection](https://g
 # Skills & Computer Languages
 
 <!-- KURO-SKILLS:START -->
-_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-13_
+_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-14_
 
 - **Python** `██████░░░░` **60%** — 17 repo(s) · 43 commits 90j · CI 100% vert
 - **TypeScript** `████░░░░░░` **35%** — 5 repo(s) · 11 commits 90j · CI 100% vert
@@ -124,10 +124,10 @@ _Skills mesurés automatiquement depuis les repos — preuves dans `skills.json`
 - **PyTorch** `██░░░░░░░░` **20%** — 5 repo(s) · 13 commits 90j · CI 100% vert
 - **PowerShell** `██░░░░░░░░` **20%** — 4 repo(s) · 20 commits 90j · CI 100% vert
 - **Rust** `██░░░░░░░░` **20%** — 4 repo(s) · 19 commits 90j · CI 100% vert
+- **Tailwind** `██░░░░░░░░` **20%** — 4 repo(s) · 11 commits 90j · CI 100% vert
 - **Vite** `██░░░░░░░░` **20%** — 4 repo(s) · 10 commits 90j · CI 100% vert
 - **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 19 commits 90j · CI 100% vert
 - **NumPy** `██░░░░░░░░` **20%** — 2 repo(s) · 9 commits 90j · CI 100% vert
-- **Tailwind** `██░░░░░░░░` **15%** — 4 repo(s) · 11 commits 90j
 - **React** `██░░░░░░░░` **15%** — 3 repo(s) · 0 commits 90j · CI 100% vert
 - _+ 17 autres : FastAPI, LangChain, Shell, Transformers, Flask, Next.js, Nginx, Optuna, Pandas, Plotly, SciPy, Selenium, Statsmodels, Streamlit, TensorFlow, Vitest, scikit-learn_
 <!-- KURO-SKILLS:END -->
@@ -264,7 +264,7 @@ Always More is coming soon ...
 
 ## Intégration continue — état des repos
 
-Scan du 2026-12-14T16:09:27+00:00 · **23/25 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
+Scan du 2026-12-14T21:15:38+00:00 · **23/25 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
 
 | Repo | CI | Détail |
 |------|----|--------|
