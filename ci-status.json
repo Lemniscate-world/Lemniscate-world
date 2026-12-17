@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:44:44+00:00",
+  "generated_at": "2026-12-17T21:52:36+00:00",
   "overall": "red",
   "repos": [
     {
@@ -145,28 +145,28 @@
       "health": "green",
       "workflows": [
         {
-          "name": "Scheduled",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/50116801142",
-          "updated_at": "2026-12-17T17:42:29Z"
-        },
-        {
           "name": "Push on main",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/50043083865",
-          "updated_at": "2026-12-17T11:33:50Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/50117479507",
+          "updated_at": "2026-12-17T17:45:47Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/50043081369",
-          "updated_at": "2026-12-17T11:33:38Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/50117477445",
+          "updated_at": "2026-12-17T17:45:38Z"
+        },
+        {
+          "name": "Scheduled",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/50116801142",
+          "updated_at": "2026-12-17T17:42:29Z"
         }
       ]
     },
@@ -201,8 +201,8 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/50117314345",
-          "updated_at": "2026-12-17T17:44:03Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/50166245777",
+          "updated_at": "2026-12-17T21:51:44Z"
         },
         {
           "name": "Kuro Rules Compliance",
