@@ -112,18 +112,18 @@ Active progress across 15 organizational nodes under **[LambdaSection](https://g
 # Skills & Computer Languages
 
 <!-- KURO-SKILLS:START -->
-_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-20_
+_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-21_
 
-- **Python** `██████░░░░` **60%** — 17 repo(s) · 33 commits 90j · CI 100% vert
+- **Python** `██████░░░░` **60%** — 17 repo(s) · 30 commits 90j · CI 100% vert
 - **TypeScript** `████░░░░░░` **35%** — 5 repo(s) · 2 commits 90j · CI 100% vert
-- **GitHub Actions** 🆕 `███░░░░░░░` **30%** — 17 repo(s) · 33 commits 90j · CI 100% vert
+- **GitHub Actions** 🆕 `███░░░░░░░` **30%** — 17 repo(s) · 30 commits 90j · CI 100% vert
 - **CSS** `██░░░░░░░░` **25%** — 8 repo(s) · 10 commits 90j · CI 100% vert
 - **Pytest** `██░░░░░░░░` **25%** — 7 repo(s) · 16 commits 90j · CI 100% vert
-- **HTML** `██░░░░░░░░` **20%** — 8 repo(s) · 19 commits 90j · CI 100% vert
+- **HTML** `██░░░░░░░░` **20%** — 8 repo(s) · 16 commits 90j · CI 100% vert
 - **JavaScript** `██░░░░░░░░` **20%** — 5 repo(s) · 9 commits 90j · CI 100% vert
 - **PyTorch** `██░░░░░░░░` **20%** — 5 repo(s) · 13 commits 90j · CI 100% vert
-- **PowerShell** `██░░░░░░░░` **20%** — 4 repo(s) · 10 commits 90j · CI 100% vert
-- **Rust** `██░░░░░░░░` **20%** — 4 repo(s) · 9 commits 90j · CI 100% vert
+- **PowerShell** `██░░░░░░░░` **20%** — 4 repo(s) · 7 commits 90j · CI 100% vert
+- **Rust** `██░░░░░░░░` **20%** — 4 repo(s) · 6 commits 90j · CI 100% vert
 - **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 10 commits 90j · CI 100% vert
 - **NumPy** `██░░░░░░░░` **20%** — 2 repo(s) · 9 commits 90j · CI 100% vert
 - **Tailwind** `██░░░░░░░░` **15%** — 4 repo(s) · 2 commits 90j · CI 100% vert
@@ -264,7 +264,7 @@ Always More is coming soon ...
 
 ## Intégration continue — état des repos
 
-Scan du 2026-12-21T06:03:29+00:00 · **19/21 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
+Scan du 2026-12-21T12:02:49+00:00 · **19/21 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
 
 | Repo | CI | Détail |
 |------|----|--------|
