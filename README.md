@@ -264,11 +264,11 @@ Always More is coming soon ...
 
 ## Intégration continue — état des repos
 
-Scan du 2026-12-28T13:28:34+00:00 · **19/21 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
+Scan du 2026-12-28T19:50:42+00:00 · **18/21 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
 
 | Repo | CI | Détail |
 |------|----|--------|
-| [Lemniscate-world/Horcruxe-Labs](https://github.com/Lemniscate-world/Horcruxe-Labs/actions) | 🔴 | release-please |
+| [Lemniscate-world/Horcruxe-Labs](https://github.com/Lemniscate-world/Horcruxe-Labs/actions) | 🔴 | research-guardrails, release-please |
 | [LambdaSection/Astral](https://github.com/LambdaSection/Astral/actions) | 🟢 | 1 workflow(s) OK |
 | [LambdaSection/Automatons](https://github.com/LambdaSection/Automatons/actions) | 🟢 | 1 workflow(s) OK |
 | [LambdaSection/Datalint](https://github.com/LambdaSection/Datalint/actions) | 🟢 | 1 workflow(s) OK |

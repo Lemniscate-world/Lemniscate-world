@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:28:34+00:00",
+  "generated_at": "2026-12-28T19:50:42+00:00",
   "overall": "red",
   "repos": [
     {
@@ -9,10 +9,10 @@
         {
           "name": "research-guardrails",
           "status": "completed",
-          "conclusion": "success",
+          "conclusion": "failure",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Horcruxe-Labs/actions/runs/50826393864",
-          "updated_at": "2026-12-21T14:49:25Z"
+          "url": "https://github.com/Lemniscate-world/Horcruxe-Labs/actions/runs/52333233023",
+          "updated_at": "2026-12-28T16:08:11Z"
         },
         {
           "name": "kuro-rules-compliance",
@@ -97,16 +97,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52127698548",
-          "updated_at": "2026-12-27T15:08:21Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52360489080",
+          "updated_at": "2026-12-28T18:41:32Z"
         },
         {
           "name": "Validation Pipeline (R108)",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52111061054",
-          "updated_at": "2026-12-27T12:51:57Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52330174262",
+          "updated_at": "2026-12-28T15:52:53Z"
         },
         {
           "name": "Code Quality: Scheduled",
@@ -149,16 +149,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52259695680",
-          "updated_at": "2026-12-28T08:48:12Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52305125261",
+          "updated_at": "2026-12-28T13:30:48Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52259694952",
-          "updated_at": "2026-12-28T08:48:03Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52305123837",
+          "updated_at": "2026-12-28T13:30:23Z"
         },
         {
           "name": "Scheduled",
@@ -201,8 +201,16 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52304746461",
-          "updated_at": "2026-12-28T13:27:24Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52372473456",
+          "updated_at": "2026-12-28T19:50:03Z"
+        },
+        {
+          "name": "Kuro Rules Compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52360825450",
+          "updated_at": "2026-12-28T18:43:29Z"
         },
         {
           "name": "kuro-rules-guard",
@@ -211,14 +219,6 @@
           "attempt": 1,
           "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52296845610",
           "updated_at": "2026-12-28T12:40:01Z"
-        },
-        {
-          "name": "Kuro Rules Compliance",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52127831098",
-          "updated_at": "2026-12-27T15:09:32Z"
         },
         {
           "name": "Scheduled",
@@ -240,6 +240,12 @@
     "LambdaSection/Sugar"
   ],
   "actions": [
+    {
+      "repo": "Lemniscate-world/Horcruxe-Labs",
+      "workflow": "research-guardrails",
+      "action": "rerun_triggered",
+      "detail": "relance jobs échoués (run 52333233023, tentative 1)"
+    },
     {
       "repo": "Lemniscate-world/Horcruxe-Labs",
       "workflow": "release-please",
