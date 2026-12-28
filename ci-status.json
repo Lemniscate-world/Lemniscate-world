@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:16:48+00:00",
+  "generated_at": "2026-12-28T01:30:07+00:00",
   "overall": "red",
   "repos": [
     {
@@ -41,8 +41,8 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/Astral/actions/runs/50681712108",
-          "updated_at": "2026-12-20T21:23:52Z"
+          "url": "https://github.com/LambdaSection/Astral/actions/runs/52173498427",
+          "updated_at": "2026-12-27T21:24:05Z"
         }
       ]
     },
@@ -149,16 +149,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52140452687",
-          "updated_at": "2026-12-27T16:51:44Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52172773157",
+          "updated_at": "2026-12-27T21:17:54Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52140452592",
-          "updated_at": "2026-12-27T16:51:30Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52172772356",
+          "updated_at": "2026-12-27T21:17:38Z"
         },
         {
           "name": "Scheduled",
@@ -201,8 +201,8 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52172655669",
-          "updated_at": "2026-12-27T21:16:02Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52202551630",
+          "updated_at": "2026-12-28T01:29:22Z"
         },
         {
           "name": "Kuro Rules Compliance",
