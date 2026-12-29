@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:49:01+00:00",
+  "generated_at": "2026-12-29T10:32:11+00:00",
   "overall": "red",
   "repos": [
     {
@@ -229,16 +229,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52372658164",
-          "updated_at": "2026-12-28T19:52:05Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52436006161",
+          "updated_at": "2026-12-29T02:50:16Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52372657370",
-          "updated_at": "2026-12-28T19:51:57Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52436005502",
+          "updated_at": "2026-12-29T02:49:51Z"
         },
         {
           "name": "Scheduled",
@@ -281,8 +281,8 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52435863766",
-          "updated_at": "2026-12-29T02:48:07Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52501591970",
+          "updated_at": "2026-12-29T10:31:29Z"
         },
         {
           "name": "Kuro Rules Compliance",
@@ -323,8 +323,8 @@
     {
       "repo": "Lemniscate-world/Horcruxe-Labs",
       "workflow": "research-guardrails",
-      "action": "issue_opened",
-      "detail": "issue #2"
+      "action": "issue_updated",
+      "detail": "issue #2 mise à jour"
     },
     {
       "repo": "Lemniscate-world/Horcruxe-Labs",
