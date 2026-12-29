@@ -112,24 +112,24 @@ Active progress across 15 organizational nodes under **[LambdaSection](https://g
 # Skills & Computer Languages
 
 <!-- KURO-SKILLS:START -->
-_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-28_
+_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-29_
 
-- **Python** `██████░░░░` **55%** — 17 repo(s) · 25 commits 90j · CI 100% vert
+- **Python** `██████░░░░` **60%** — 17 repo(s) · 30 commits 90j · CI 100% vert
 - **TypeScript** `████░░░░░░` **35%** — 5 repo(s) · 2 commits 90j · CI 100% vert
-- **GitHub Actions** 🆕 `███░░░░░░░` **30%** — 17 repo(s) · 25 commits 90j · CI 100% vert
-- **CSS** `██░░░░░░░░` **25%** — 8 repo(s) · 8 commits 90j · CI 100% vert
-- **Pytest** `██░░░░░░░░` **25%** — 7 repo(s) · 14 commits 90j · CI 100% vert
-- **HTML** `██░░░░░░░░` **20%** — 8 repo(s) · 11 commits 90j · CI 100% vert
-- **JavaScript** `██░░░░░░░░` **20%** — 5 repo(s) · 7 commits 90j · CI 100% vert
-- **PyTorch** `██░░░░░░░░` **20%** — 5 repo(s) · 11 commits 90j · CI 100% vert
+- **GitHub Actions** 🆕 `███░░░░░░░` **30%** — 17 repo(s) · 30 commits 90j · CI 100% vert
+- **CSS** `██░░░░░░░░` **25%** — 8 repo(s) · 13 commits 90j · CI 100% vert
+- **Pytest** `██░░░░░░░░` **25%** — 7 repo(s) · 19 commits 90j · CI 100% vert
+- **HTML** `██░░░░░░░░` **20%** — 8 repo(s) · 16 commits 90j · CI 100% vert
+- **JavaScript** `██░░░░░░░░` **20%** — 5 repo(s) · 12 commits 90j · CI 100% vert
+- **PyTorch** `██░░░░░░░░` **20%** — 5 repo(s) · 16 commits 90j · CI 100% vert
 - **PowerShell** `██░░░░░░░░` **20%** — 4 repo(s) · 4 commits 90j · CI 100% vert
-- **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 8 commits 90j · CI 100% vert
+- **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 13 commits 90j · CI 100% vert
+- **NumPy** `██░░░░░░░░` **20%** — 2 repo(s) · 12 commits 90j · CI 100% vert
 - **Rust** `██░░░░░░░░` **15%** — 4 repo(s) · 3 commits 90j · CI 100% vert
 - **Tailwind** `██░░░░░░░░` **15%** — 4 repo(s) · 2 commits 90j · CI 100% vert
 - **Vite** `██░░░░░░░░` **15%** — 4 repo(s) · 1 commits 90j · CI 100% vert
 - **React** `██░░░░░░░░` **15%** — 3 repo(s) · 0 commits 90j · CI 100% vert
-- **FastAPI** `██░░░░░░░░` **15%** — 2 repo(s) · 1 commits 90j
-- _+ 17 autres : LangChain, NumPy, Shell, Transformers, Flask, Next.js, Nginx, Optuna, Pandas, Plotly, SciPy, Selenium, Statsmodels, Streamlit, TensorFlow, Vitest, scikit-learn_
+- _+ 17 autres : FastAPI, LangChain, Shell, Transformers, Flask, Next.js, Nginx, Optuna, Pandas, Plotly, SciPy, Selenium, Statsmodels, Streamlit, TensorFlow, Vitest, scikit-learn_
 <!-- KURO-SKILLS:END -->
 
 [![My Skills](https://skillicons.dev/icons?i=python,html,tensorflow,git,bash,d3,css,ts,replit,react,qt,pnpm,npm,flask,latex,github,linux,py,regex,svg,ubuntu,twitter,vercel,vscode,windows,md,debian,docker,githubactions,linkedin,obsidian,pytorch,js,haskell,electron,nextjs,c,dart,flutter,vite,r,fastapi,kali,nginx,scala,supabase,tailwind&perline=30)](https://skillicons.dev)
@@ -264,7 +264,7 @@ Always More is coming soon ...
 
 ## Intégration continue — état des repos
 
-Scan du 2026-12-29T10:32:11+00:00 · **28/31 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
+Scan du 2026-12-29T12:51:28+00:00 · **29/32 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
 
 | Repo | CI | Détail |
 |------|----|--------|
@@ -273,7 +273,7 @@ Scan du 2026-12-29T10:32:11+00:00 · **28/31 checks verts** · 6 repo(s) sans CI
 | [LambdaSection/Automatons](https://github.com/LambdaSection/Automatons/actions) | 🟢 | 1 workflow(s) OK |
 | [LambdaSection/Datalint](https://github.com/LambdaSection/Datalint/actions) | 🟢 | 1 workflow(s) OK |
 | [LambdaSection/Metatron](https://github.com/LambdaSection/Metatron/actions) | 🟢 | 1 workflow(s) OK |
-| [LambdaSection/NeuralDBG](https://github.com/LambdaSection/NeuralDBG/actions) | 🟢 | 14 workflow(s) OK |
+| [LambdaSection/NeuralDBG](https://github.com/LambdaSection/NeuralDBG/actions) | 🟢 | 15 workflow(s) OK |
 | [LambdaSection/TokenWise](https://github.com/LambdaSection/TokenWise/actions) | 🟢 | 1 workflow(s) OK |
 | [Lemniscate-world/Lemniscate-world](https://github.com/Lemniscate-world/Lemniscate-world/actions) | 🟢 | 3 workflow(s) OK |
 | [Lemniscate-world/LifeTrack](https://github.com/Lemniscate-world/LifeTrack/actions) | 🟢 | 2 workflow(s) OK |

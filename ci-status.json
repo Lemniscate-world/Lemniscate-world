@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:32:11+00:00",
+  "generated_at": "2026-12-29T12:51:28+00:00",
   "overall": "red",
   "repos": [
     {
@@ -97,112 +97,120 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397430600",
-          "updated_at": "2026-12-28T22:18:41Z"
-        },
-        {
-          "name": "Kuro Rules Compliance",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397430591",
-          "updated_at": "2026-12-28T22:17:39Z"
-        },
-        {
-          "name": "Code Quality Review",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397430589",
-          "updated_at": "2026-12-28T22:18:41Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515041059",
+          "updated_at": "2026-12-29T11:55:27Z"
         },
         {
           "name": "release-please",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397430562",
-          "updated_at": "2026-12-28T22:21:10Z"
-        },
-        {
-          "name": "Build",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397430555",
-          "updated_at": "2026-12-28T22:18:07Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515041053",
+          "updated_at": "2026-12-29T11:57:29Z"
         },
         {
           "name": "Validation Pipeline (R108)",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397430550",
-          "updated_at": "2026-12-28T22:19:29Z"
-        },
-        {
-          "name": "Codacy",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397430532",
-          "updated_at": "2026-12-28T22:26:17Z"
-        },
-        {
-          "name": "kuro-rules-compliance",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397430527",
-          "updated_at": "2026-12-28T22:17:39Z"
-        },
-        {
-          "name": "Pre-commit",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397430521",
-          "updated_at": "2026-12-28T22:20:15Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515041011",
+          "updated_at": "2026-12-29T11:56:26Z"
         },
         {
           "name": "Qodo Code Review",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397430501",
-          "updated_at": "2026-12-28T22:18:15Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515040981",
+          "updated_at": "2026-12-29T11:55:02Z"
+        },
+        {
+          "name": "Codacy",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515040975",
+          "updated_at": "2026-12-29T12:03:57Z"
         },
         {
           "name": "CI",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397430479",
-          "updated_at": "2026-12-28T22:19:43Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515040960",
+          "updated_at": "2026-12-29T11:56:57Z"
         },
         {
-          "name": "Code Quality: Push on main",
+          "name": "kuro-rules-compliance",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397429038",
-          "updated_at": "2026-12-28T22:19:19Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515040959",
+          "updated_at": "2026-12-29T11:54:34Z"
+        },
+        {
+          "name": "Kuro Rules Compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515040950",
+          "updated_at": "2026-12-29T11:54:35Z"
+        },
+        {
+          "name": "Code Quality Review",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515040931",
+          "updated_at": "2026-12-29T11:55:30Z"
+        },
+        {
+          "name": "Pre-commit",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515040929",
+          "updated_at": "2026-12-29T11:56:32Z"
+        },
+        {
+          "name": "Build",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515040910",
+          "updated_at": "2026-12-29T11:54:53Z"
         },
         {
           "name": "Push on main",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397428773",
-          "updated_at": "2026-12-28T22:19:40Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515040698",
+          "updated_at": "2026-12-29T11:56:27Z"
+        },
+        {
+          "name": "Code Quality: Push on main",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515040615",
+          "updated_at": "2026-12-29T11:56:06Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52397427992",
-          "updated_at": "2026-12-28T22:18:31Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52515039226",
+          "updated_at": "2026-12-29T11:55:38Z"
+        },
+        {
+          "name": "Graph Update: pip in /., /examples #1833636041",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52514013113",
+          "updated_at": "2026-12-29T11:49:37Z"
         }
       ]
     },
@@ -229,16 +237,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52436006161",
-          "updated_at": "2026-12-29T02:50:16Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52501738819",
+          "updated_at": "2026-12-29T10:33:14Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52436005502",
-          "updated_at": "2026-12-29T02:49:51Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52501738190",
+          "updated_at": "2026-12-29T10:33:18Z"
         },
         {
           "name": "Scheduled",
@@ -281,8 +289,16 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52501591970",
-          "updated_at": "2026-12-29T10:31:29Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52524292410",
+          "updated_at": "2026-12-29T12:50:32Z"
+        },
+        {
+          "name": "kuro-rules-guard",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52514274707",
+          "updated_at": "2026-12-29T11:49:47Z"
         },
         {
           "name": "Kuro Rules Compliance",
@@ -291,14 +307,6 @@
           "attempt": 1,
           "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52360825450",
           "updated_at": "2026-12-28T18:43:29Z"
-        },
-        {
-          "name": "kuro-rules-guard",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52296845610",
-          "updated_at": "2026-12-28T12:40:01Z"
         },
         {
           "name": "Scheduled",
