@@ -41,8 +41,8 @@ projects: 74
 ## Projets actifs (7j)
 
 - **NeuralDBG** `ab505bf` 2026-12-29: _fix(docs): markdownlint cleanup for moved docs and exclude g_ — 72% Actif (5 commits 30j)
-- **DataLint** `e575d74` 2026-12-30: _Merge pull request #21 from LambdaSection/docs/pypi-roadmap-_ — 20% En Pause (25 commits 30j)
-- **TokenWise** `e0a6ba8` 2026-12-30: _chore(rules): sync compliance, redirectors and manifest_ — 20% En Pause (3 commits 30j)
+- **DataLint** `e575d74` 2026-12-30: _Merge pull request #21 from LambdaSection/docs/pypi-roadmap-_ — 20% Actif (25 commits 30j)
+- **TokenWise** `e0a6ba8` 2026-12-30: _chore(rules): sync compliance, redirectors and manifest_ — 20% Actif (3 commits 30j)
 
 ## Verite
 

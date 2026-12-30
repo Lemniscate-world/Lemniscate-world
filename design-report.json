@@ -1,73 +1,13 @@
 [
   {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "antipattern": "low-contrast",
+    "name": "Low contrast text",
+    "description": "Text does not meet WCAG AA contrast requirements (4.5:1 for body, 3:1 for large text). Increase the contrast between text and background.",
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 138,
-    "snippet": "10.88px functional text \"FR\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 138,
-    "snippet": "10.88px functional text \"EN\" (below 11px floor)"
-  },
-  {
-    "antipattern": "tiny-text",
-    "name": "Tiny body text",
-    "description": "Body text below 12px is hard to read, especially on high-DPI screens. Use at least 14px for body content, 16px is ideal.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 141,
-    "snippet": "11.52px body text"
-  },
-  {
-    "antipattern": "wide-tracking",
-    "name": "Wide letter spacing on body text",
-    "description": "Letter spacing above 0.05em on body text disrupts natural character groupings and slows reading. Reserve wide tracking for short uppercase labels only.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 141,
-    "snippet": "letter-spacing: 0.07em on body text"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 145,
-    "snippet": "10.56px functional text \"Actifs\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 146,
-    "snippet": "10.56px functional text \"En validation\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 147,
-    "snippet": "10.56px functional text \"Prototypes\" (below 11px floor)"
+    "line": 193,
+    "snippet": ":hover state 1.5:1 (need 4.5:1) — text #d4d4d4 on #ffffff (and 11 more)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -77,6 +17,76 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 148,
+    "snippet": "10.88px functional text \"FR\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 148,
+    "snippet": "10.88px functional text \"EN\" (below 11px floor)"
+  },
+  {
+    "antipattern": "tiny-text",
+    "name": "Tiny body text",
+    "description": "Body text below 12px is hard to read, especially on high-DPI screens. Use at least 14px for body content, 16px is ideal.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 151,
+    "snippet": "11.52px body text"
+  },
+  {
+    "antipattern": "wide-tracking",
+    "name": "Wide letter spacing on body text",
+    "description": "Letter spacing above 0.05em on body text disrupts natural character groupings and slows reading. Reserve wide tracking for short uppercase labels only.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 151,
+    "snippet": "letter-spacing: 0.07em on body text"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 155,
+    "snippet": "10.56px functional text \"Actifs\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 156,
+    "snippet": "10.56px functional text \"En validation\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 157,
+    "snippet": "10.56px functional text \"Prototypes\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 158,
     "snippet": "10.56px functional text \"Recherche\" (below 11px floor)"
   },
   {
@@ -86,7 +96,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 149,
+    "line": 159,
     "snippet": "10.56px functional text \"Nouveaux\" (below 11px floor)"
   },
   {
@@ -96,7 +106,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 150,
+    "line": 160,
     "snippet": "10.56px functional text \"Archivés\" (below 11px floor)"
   },
   {
@@ -106,7 +116,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 151,
+    "line": 161,
     "snippet": "10.56px functional text \"Autres\" (below 11px floor)"
   },
   {
@@ -117,17 +127,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 192,
-    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 193,
-    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
+    "snippet": "10.88px functional text \"72%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -137,7 +137,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 194,
-    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
+    "snippet": "10.24px functional text \"S-1 · →\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -146,8 +146,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 195,
-    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+    "line": 194,
+    "snippet": "10.24px functional text \"Voir le projet\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -157,17 +157,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 197,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 198,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "snippet": "10.88px functional text \"64%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -177,7 +167,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 199,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "snippet": "10.24px functional text \"S-2 · →\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -186,18 +176,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 200,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 201,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+    "line": 199,
+    "snippet": "10.24px functional text \"Voir le projet\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -207,17 +187,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 202,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 203,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+    "snippet": "10.88px functional text \"60%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -227,7 +197,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 204,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "snippet": "10.24px functional text \"S-LABO · →\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -236,18 +206,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 205,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 206,
-    "snippet": "10.08px functional text \"Nouveau\" (below 11px floor)"
+    "line": 204,
+    "snippet": "10.24px functional text \"Voir le projet\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -257,17 +217,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 207,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 208,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+    "snippet": "10.88px functional text \"20%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -277,7 +227,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 209,
-    "snippet": "10.08px functional text \"En validation\" (below 11px floor)"
+    "snippet": "10.24px functional text \"S-1 · →\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -286,18 +236,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 210,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 211,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+    "line": 209,
+    "snippet": "10.24px functional text \"Voir le projet\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -307,17 +247,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 212,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 213,
-    "snippet": "10.08px functional text \"Outil\" (below 11px floor)"
+    "snippet": "10.88px functional text \"20%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -327,7 +257,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 214,
-    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
+    "snippet": "10.24px functional text \"S-1 · →\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -336,18 +266,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 215,
-    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 216,
-    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
+    "line": 214,
+    "snippet": "10.24px functional text \"Voir le projet\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -357,17 +277,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 217,
-    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 218,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "snippet": "10.88px functional text \"8%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -377,7 +287,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 219,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+    "snippet": "10.24px functional text \"S-9 · →\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -386,78 +296,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 220,
-    "snippet": "10.08px functional text \"Outil\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 221,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 222,
-    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 223,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 237,
-    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 238,
-    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 239,
-    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 240,
-    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+    "line": 219,
+    "snippet": "10.24px functional text \"Voir le projet\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -467,26 +307,6 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 242,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 243,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 257,
     "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
   },
   {
@@ -496,7 +316,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 258,
+    "line": 243,
     "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
   },
   {
@@ -506,7 +326,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 259,
+    "line": 244,
     "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
   },
   {
@@ -516,8 +336,158 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 260,
+    "line": 245,
     "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 247,
+    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 248,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 249,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 250,
+    "snippet": "10.08px functional text \"Recherche\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 251,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 252,
+    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 253,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 254,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 255,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 256,
+    "snippet": "10.08px functional text \"Nouveau\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 257,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 258,
+    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 259,
+    "snippet": "10.08px functional text \"Recherche\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 260,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 261,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -537,7 +507,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 263,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Outil\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -547,7 +517,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 264,
-    "snippet": "10.08px functional text \"Pivot\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -557,7 +527,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 265,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -567,7 +537,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 266,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -577,7 +547,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 267,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -587,7 +557,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 268,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -596,8 +566,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 282,
-    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
+    "line": 269,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -606,8 +576,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 283,
-    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
+    "line": 270,
+    "snippet": "10.08px functional text \"Outil\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -616,8 +586,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 284,
-    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
+    "line": 271,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -626,8 +596,18 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 285,
-    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+    "line": 272,
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 273,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -637,7 +617,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 287,
-    "snippet": "10.08px functional text \"En validation\" (below 11px floor)"
+    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -647,7 +627,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 288,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -657,7 +637,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 289,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -667,17 +647,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 290,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 291,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -697,7 +667,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 293,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -706,17 +676,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 294,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 308,
+    "line": 307,
     "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
   },
   {
@@ -726,7 +686,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 309,
+    "line": 308,
     "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
   },
   {
@@ -736,7 +696,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 310,
+    "line": 309,
     "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
   },
   {
@@ -746,8 +706,18 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 311,
+    "line": 310,
     "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 312,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -766,8 +736,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 327,
-    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
+    "line": 314,
+    "snippet": "10.08px functional text \"Pivot\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -776,8 +746,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 328,
-    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
+    "line": 315,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -786,8 +756,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 329,
-    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
+    "line": 316,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -796,8 +766,18 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 330,
-    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+    "line": 317,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 318,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -807,7 +787,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 332,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -817,7 +797,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 333,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -827,36 +807,6 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 334,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 348,
-    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 349,
-    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 350,
     "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
   },
   {
@@ -866,7 +816,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 351,
+    "line": 335,
     "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
@@ -876,7 +826,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 353,
+    "line": 337,
     "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
@@ -886,127 +836,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 354,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 355,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 369,
-    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 370,
-    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 371,
-    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 372,
-    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 374,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 375,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 389,
-    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 390,
-    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 391,
-    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 392,
-    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 394,
+    "line": 338,
     "snippet": "10.08px functional text \"Recherche\" (below 11px floor)"
   },
   {
@@ -1016,7 +846,367 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 395,
+    "line": 339,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 340,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 341,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 342,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 343,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 344,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 358,
+    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 359,
+    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 360,
+    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 361,
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 363,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 377,
+    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 378,
+    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 379,
+    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 380,
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 382,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 383,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 384,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 398,
+    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 399,
+    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 400,
+    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 401,
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 403,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 404,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 405,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 419,
+    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 420,
+    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 421,
+    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 422,
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 424,
+    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 425,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 439,
+    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 440,
+    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 441,
+    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 442,
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 444,
+    "snippet": "10.08px functional text \"Recherche\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 445,
     "snippet": "10.08px functional text \"Archivé (2026-09-28)\" (below 11px floor)"
   },
   {
@@ -1026,218 +1216,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 409,
-    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 410,
-    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 411,
-    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 412,
-    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 414,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 415,
-    "snippet": "10.08px functional text \"Recherche\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 416,
-    "snippet": "10.08px functional text \"Recherche\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 417,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 418,
-    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 432,
-    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 433,
-    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 434,
-    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 435,
-    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 437,
-    "snippet": "10.08px functional text \"Recherche\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 451,
-    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 452,
-    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 453,
-    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 454,
-    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 456,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 457,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 458,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 459,
-    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1247,7 +1227,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 460,
-    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
+    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1257,6 +1237,56 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 461,
+    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 462,
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 464,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 465,
+    "snippet": "10.08px functional text \"Recherche\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 466,
+    "snippet": "10.08px functional text \"Recherche\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 467,
     "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
@@ -1266,7 +1296,17 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 475,
+    "line": 468,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 482,
     "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
   },
   {
@@ -1276,7 +1316,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 476,
+    "line": 483,
     "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
   },
   {
@@ -1286,7 +1326,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 477,
+    "line": 484,
     "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
   },
   {
@@ -1296,7 +1336,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 478,
+    "line": 485,
     "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
@@ -1306,7 +1346,57 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 480,
+    "line": 487,
+    "snippet": "10.08px functional text \"Recherche\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 501,
+    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 502,
+    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 503,
+    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 504,
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 506,
     "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
@@ -1316,7 +1406,57 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 494,
+    "line": 507,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 508,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 509,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 510,
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 511,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 525,
     "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
   },
   {
@@ -1326,7 +1466,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 495,
+    "line": 526,
     "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
   },
   {
@@ -1336,7 +1476,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 496,
+    "line": 527,
     "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
   },
   {
@@ -1346,7 +1486,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 497,
+    "line": 528,
     "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
@@ -1356,8 +1496,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 499,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "line": 530,
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1366,17 +1506,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 500,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
-  },
-  {
-    "antipattern": "undersized-ui-text",
-    "name": "Undersized functional text",
-    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
-    "severity": "warning",
-    "category": "quality",
-    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 514,
+    "line": 544,
     "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
   },
   {
@@ -1386,7 +1516,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 515,
+    "line": 545,
     "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
   },
   {
@@ -1396,7 +1526,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 516,
+    "line": 546,
     "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
   },
   {
@@ -1406,7 +1536,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 517,
+    "line": 547,
     "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
@@ -1416,7 +1546,7 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 519,
+    "line": 549,
     "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
   },
   {
@@ -1426,8 +1556,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 520,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "line": 550,
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1436,8 +1566,8 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 521,
-    "snippet": "10.08px functional text \"Actif\" (below 11px floor)"
+    "line": 564,
+    "snippet": "10.24px functional text \"Projet\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1446,7 +1576,67 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 522,
+    "line": 565,
+    "snippet": "10.24px functional text \"Progression\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 566,
+    "snippet": "10.24px functional text \"Statut\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 567,
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 569,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 570,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 571,
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
+  },
+  {
+    "antipattern": "undersized-ui-text",
+    "name": "Undersized functional text",
+    "description": "Interactive and content-bearing UI text (links, buttons, nav items, labels, table cells, meta rows, timecodes) below 11px is a legibility failure, not a style choice. WCAG sets no absolute pixel floor, but functional text under 11px is a defensible quality bar: it fails on high-DPI and small viewports and it degrades tap and read targets. The 11px floor holds even inside a footer; only non-interactive legal smallprint gets the softer 10px floor. Being ON the DESIGN.md size ramp does not exempt a value here: adding 8px to the ramp launders the token but not the legibility problem, and that is exactly the escape hatch this rule closes. Exempts sup/sub, visually-hidden (sr-only) text, and code/terminal contexts. Decorative letterspaced micro-labels are still functional and stay in scope.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 572,
     "snippet": "10.08px functional text \"Externe\" (below 11px floor)"
   },
   {
@@ -1622,7 +1812,7 @@
     "category": "slop",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 0,
-    "snippet": "51 em-dashes in body text",
+    "snippet": "52 em-dashes in body text",
     "advisory": true
   }
 ]
