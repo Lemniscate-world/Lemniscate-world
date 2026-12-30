@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:11:04+00:00",
+  "generated_at": "2026-12-30T18:13:58+00:00",
   "overall": "red",
   "repos": [
     {
@@ -29,68 +29,6 @@
           "attempt": 2,
           "url": "https://github.com/Lemniscate-world/Horcruxe-Labs/actions/runs/47887230940",
           "updated_at": "2026-12-08T04:56:55Z"
-        }
-      ]
-    },
-    {
-      "name": "Lemniscate-world/kuro-rules",
-      "health": "red",
-      "workflows": [
-        {
-          "name": "Kuro",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52807148893",
-          "updated_at": "2026-12-30T17:56:23Z"
-        },
-        {
-          "name": "Kuro Rules Compliance",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52807059874",
-          "updated_at": "2026-12-30T17:53:55Z"
-        },
-        {
-          "name": "Evals",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52807059812",
-          "updated_at": "2026-12-30T17:53:51Z"
-        },
-        {
-          "name": "Rules Audit",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52807059658",
-          "updated_at": "2026-12-30T17:53:54Z"
-        },
-        {
-          "name": "release-please",
-          "status": "completed",
-          "conclusion": "failure",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52807059646",
-          "updated_at": "2026-12-30T17:56:08Z"
-        },
-        {
-          "name": "Quality",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52807059633",
-          "updated_at": "2026-12-30T17:54:23Z"
-        },
-        {
-          "name": "Push on master",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52807057787",
-          "updated_at": "2026-12-30T17:55:14Z"
         }
       ]
     },
@@ -368,19 +306,19 @@
       "workflows": [
         {
           "name": "Push on main",
-          "status": "completed",
-          "conclusion": "success",
+          "status": "in_progress",
+          "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52807526559",
-          "updated_at": "2026-12-30T17:57:23Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52810441053",
+          "updated_at": "2026-12-30T18:13:15Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52807525150",
-          "updated_at": "2026-12-30T17:57:19Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52810440224",
+          "updated_at": "2026-12-30T18:13:36Z"
         },
         {
           "name": "Scheduled",
@@ -413,6 +351,68 @@
           "updated_at": "2026-12-01T17:02:02Z"
         }
       ]
+    },
+    {
+      "name": "Lemniscate-world/kuro-rules",
+      "health": "green",
+      "workflows": [
+        {
+          "name": "Kuro",
+          "status": "pending",
+          "conclusion": null,
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52810466272",
+          "updated_at": "2026-12-30T18:13:01Z"
+        },
+        {
+          "name": "Quality",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52810411703",
+          "updated_at": "2026-12-30T18:13:26Z"
+        },
+        {
+          "name": "release-please",
+          "status": "in_progress",
+          "conclusion": null,
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52810411476",
+          "updated_at": "2026-12-30T18:12:49Z"
+        },
+        {
+          "name": "Rules Audit",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52810411427",
+          "updated_at": "2026-12-30T18:12:58Z"
+        },
+        {
+          "name": "Evals",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52810411319",
+          "updated_at": "2026-12-30T18:12:53Z"
+        },
+        {
+          "name": "Kuro Rules Compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52810411225",
+          "updated_at": "2026-12-30T18:12:57Z"
+        },
+        {
+          "name": "Push on master",
+          "status": "in_progress",
+          "conclusion": null,
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52810411178",
+          "updated_at": "2026-12-30T18:13:04Z"
+        }
+      ]
     }
   ],
   "no_ci": [
@@ -435,12 +435,6 @@
       "workflow": "release-please",
       "action": "issue_updated",
       "detail": "issue #1 mise à jour"
-    },
-    {
-      "repo": "Lemniscate-world/kuro-rules",
-      "workflow": "release-please",
-      "action": "rerun_triggered",
-      "detail": "relance jobs échoués (run 52807059646, tentative 1)"
     }
   ]
 }
