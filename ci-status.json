@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:35:50+00:00",
+  "generated_at": "2026-12-30T16:37:55+00:00",
   "overall": "red",
   "repos": [
     {
@@ -306,19 +306,19 @@
       "workflows": [
         {
           "name": "Push on main",
-          "status": "in_progress",
-          "conclusion": null,
+          "status": "completed",
+          "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52792910655",
-          "updated_at": "2026-12-30T16:34:53Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52793330057",
+          "updated_at": "2026-12-30T16:37:45Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52792909381",
-          "updated_at": "2026-12-30T16:35:29Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52793328641",
+          "updated_at": "2026-12-30T16:37:46Z"
         },
         {
           "name": "Scheduled",
@@ -357,20 +357,60 @@
       "health": "green",
       "workflows": [
         {
+          "name": "Kuro",
+          "status": "in_progress",
+          "conclusion": null,
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52793284539",
+          "updated_at": "2026-12-30T16:36:58Z"
+        },
+        {
+          "name": "Evals",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52793284134",
+          "updated_at": "2026-12-30T16:36:48Z"
+        },
+        {
           "name": "Kuro Rules Compliance",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52785165603",
-          "updated_at": "2026-12-30T15:52:33Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52793283996",
+          "updated_at": "2026-12-30T16:37:15Z"
         },
         {
-          "name": "Kuro",
+          "name": "Rules Audit",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52775466410",
-          "updated_at": "2026-12-30T14:59:43Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52793283958",
+          "updated_at": "2026-12-30T16:36:50Z"
+        },
+        {
+          "name": "Quality",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52793283889",
+          "updated_at": "2026-12-30T16:37:20Z"
+        },
+        {
+          "name": "release-please",
+          "status": "in_progress",
+          "conclusion": null,
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52793283831",
+          "updated_at": "2026-12-30T16:36:43Z"
+        },
+        {
+          "name": "Push on master",
+          "status": "in_progress",
+          "conclusion": null,
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52793283005",
+          "updated_at": "2026-12-30T16:36:53Z"
         },
         {
           "name": "kuro-rules-guard",
