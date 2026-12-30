@@ -2,6 +2,14 @@
   <img src=https://github.com/user-attachments/assets/9c7d774f-2791-4815-9686-4c670d4c7b1f>
 </p>
 
+## 🌐 [Portfolio Dashboard →](https://lemniscate-world.github.io/Lemniscate-world/) · [Mondes →](https://lemniscate-world.github.io/Lemniscate-world/sections/) · [Blog →](https://lemniscate-world.github.io/Lemniscate-world/blog/)
+
+> **74 projets · 15 sections · Auto-généré depuis Epingle_Projets.md**
+> Barres de progression, statuts live, design sombre. [Ouvrir le dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
+
+---
+
+
 Self-taught college dropout.
 My brain is a multiplexer wired for chaos and clarity.
 Antisocial coder. Polymath. Borderline.
@@ -15,33 +23,30 @@ Building systems for futures that don't exist yet.
 
 ---
 
-## 🌐 [Portfolio Dashboard →](https://lemniscate-world.github.io/Lemniscate-world/) · [Mondes →](https://lemniscate-world.github.io/Lemniscate-world/sections/) · [Blog →](https://lemniscate-world.github.io/Lemniscate-world/blog/)
-
-> **60 projets · 14 sections · Auto-généré depuis Epingle_Projets.md**
-> Barres de progression, statuts live, design sombre. [Ouvrir le dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
-
----
-
 # lambda-Section Studio Architecture
 
 Operating at the edge of logic, language, and machine. Building systems for futures that do not exist yet.
-Active progress across 15 organizational nodes under **[LambdaSection](https://github.com/LambdaSection)**.
+Active progress across 15 active sections (74 projects) under **[LambdaSection](https://github.com/LambdaSection)**.
 
 > Source of truth: [Epingle Projets](https://docs.google.com/document/d/1PGyC-3tWttGNy-hpDLSWdRqEa1CKrsEAj1TkmdL7iRw/edit) | [Work Calendar](https://docs.google.com/document/d/15kyBC9w7NM5bIHkEw5qQv7zLRulgfcyj9iIoFUVkXds/edit)
 
 | Section | Domain | Projects |
 |---------|--------|---------|
-| **S-1 User Lambda Enter Real AI** | AI, Neural Networks | [NeuralDBG](https://github.com/LambdaSection/NeuralDBG) (87%), [Aquarium](https://github.com/LambdaSection/Aquarium) (5%), [Neural-Agent](https://github.com/LambdaSection/Neural-Agent) (15%) |
-| **S-1b Intelligence** | Data, Observability | [Astral](https://github.com/LambdaSection/Astral) (15%), [Datalint](https://github.com/LambdaSection/Datalint) (15%), [TokenWise](https://github.com/LambdaSection/TokenWise) (0%) |
-| **S-1c LLM Tools** | Codegen, Assistants | [Metatron](https://github.com/LambdaSection/Metatron) (0%), [Sugar](https://github.com/LambdaSection/Sugar) (0%), [Logos](https://github.com/LambdaSection/Logos) (0%) |
-| **S-2 Quant-Search** | Algorithmic Trading | OpenQuant (64%), Console (0%) |
-| **S-3 Hackin Life** | Biohacking | EchoX (7%), LifeTrack (65%), Charmed (0% Pivot), Flow-Regulator (5%) |
-| **S-4 G&S Solutions** | Fintech | Epure (25%), Hermes (5%), G&S Solutions (6%) |
-| **S-7 Helium Chain** | Blockchain, DeFi | Helium (33%) |
-| **S-8 AI8** | Algorithms | Dissect (20%), BloomDB (0%), [Odin](https://github.com/LambdaSection/Odin) (10%) |
-| **S-12 Hypatia** | Physics & Math | [AEther](https://github.com/Lemniscate-world/AEther) (7%) |
-| **S-14 Charles** | BeatMaking, Art | OpenMind (15%), Charles (0%) |
-| **S-15 XCAD** | CAD, Engineering | Epure (15%), Mori (0%) |
+| **S-1 User Lambda Enter Real AI** | AI, Réseaux de Neurones | [NeuralDBG](https://github.com/LambdaSection/NeuralDBG) (72%), NeuralDBG-Engine (42%), Neural-Agent (50%), Aladin (40%), [Astral](https://github.com/LambdaSection/Astral) (15%), [DataLint](https://github.com/LambdaSection/DataLint) (15%), [Odin](https://github.com/LambdaSection/Odin) (20%), [NeuroDose](https://github.com/Lemniscate-world/NeuroDose) (40%), [Aquarium](https://github.com/LambdaSection/Aquarium) (15%), Damon (10%), [Metatron](https://github.com/LambdaSection/Metatron) (15%), TokenWise (15%), Prompt2Model (0%), Automatons (15%), Onlook (0%), Verbose (10%), Vault (5%), Neural-Again (0%), Neural-Research (0%), NeuralDSL (0%), NeuralPaper (0%), Metatron-clean (35%), NeuralPrune (10%), github-profile (10%), Oblivion (40%), Haki (0%), KnowledgeOS (20%) |
+| **S-2 Quant-Search** | Trading Algorithmique, Modélisation Mathématique de Marchés | [OpenQuant](https://github.com/Lemniscate-world/OpenQuant) (74%), Console (15%) |
+| **S-3 Hackin Life** | Biohacking, Nootropiques, Sport, Discipline par Biologie | [EchoX](https://github.com/Lemniscate-world/EchoX) (22%), [Flow-Regulator](https://github.com/Lemniscate-world/Flow-Regulator) (5%), [Charmed](https://github.com/Lemniscate-world/Charmed) (15%), Thanatos (0%), [LifeTrack](https://github.com/Lemniscate-world/LifeTrack) (58%), bodydouble (15%), LifeStack (15%) |
+| **S-4 G&S Solutions** | Fintech | [Hermes](https://github.com/Lemniscate-world/Hermes) (25%), G&S Solutions (6%), Iroko (15%), Kapok (15%), FCI (0%), [Epure](https://github.com/Lemniscate-world/Epure) (50%), Forma (65%), DevisPro (10%) |
+| **S-5 Eclipse** | Ingénierie Informatique Aérospatiale | Bad Bunny (0%) |
+| **S-7 Helium Chain** | Blockchain, Crypto, Finance Décentralisée | [Helium](https://github.com/Lemniscate-world/Helium) (43%), GALT-Flatcoin-Concept (15%), POFS (0%) |
+| **S-8 AI8 (Algorithmic Intelligence 8)** | Algorithmes, Structures de Données | [Dissect](https://github.com/Lemniscate-world/Dissect) (30%), BloomDB (15%), Algoritmi (0%) |
+| **S-9 Network Euler** | Gestion d'entreprise, Automatisations, DevOps | [KuroGuardian](https://github.com/Lemniscate-world/KuroGuardian) (8%), lambda-ESN (0%) |
+| **S-11 SaaS X** | Création Automatisée et Rapide avec Gestion de SaaS | SaasX (10%), OpenCMO (0%) |
+| **S-12 Hypatia** | Recherches Avancées en Physique & Mathématiques | [AEther](https://github.com/Lemniscate-world/AEther) (15%), Logical Calculus (0%), Math. Theorization of Linguistics (0%), [Project-Dirac](https://github.com/Lemniscate-world/Project-Dirac) (15%), SOLARIS (15%) |
+| **S-13 Dexter.pwn** | Hacking Éthique, CTFs, Découverte de Failles Zero Day | Sybil (10%) |
+| **S-14 Charles** | BeatMaking, Art, Poésie, NFTs, Expériences Audio-Visuelles | [OpenMind](https://github.com/Lemniscate-world/OpenMind) (15%), Audio Room Visualizer (0%), Interpoem (0%), [Charles](https://github.com/Lemniscate-world/Charles) (0%), Journaux (0%), driftscape (15%) |
+| **S-15 XCAD** | CAD, Génie Civil et Électromécanique | Mori (0%) |
+| **Labo — Horcruxe Labs (Recherche)** | Recherche personnelle publiable, isolée du code prod | Horcruxe Labs (60%), russel-agent (50%) |
+| **S-Tiers — Projets Tiers / Externes (Demeter Labs)** | Missions externes, non-proprietaire | [DevDemeterDAO](https://github.com/Lemniscate-world/DevDemeterDAO) (25%), [XP_Farming_System](https://github.com/Lemniscate-world/XP_Farming_System) (25%), [Constant_Yield](https://github.com/Lemniscate-world/Constant_Yield) (18%), Nwt (0%) |
 
 ---
 
