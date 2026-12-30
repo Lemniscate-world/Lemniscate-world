@@ -32,16 +32,16 @@ Active progress across 15 active sections (74 projects) under **[LambdaSection](
 
 | Section | Domain | Projects |
 |---------|--------|---------|
-| **S-1 User Lambda Enter Real AI** | AI, Réseaux de Neurones | [NeuralDBG](https://github.com/LambdaSection/NeuralDBG) (72%), NeuralDBG-Engine (42%), Neural-Agent (50%), Aladin (40%), [Astral](https://github.com/LambdaSection/Astral) (15%), [DataLint](https://github.com/LambdaSection/DataLint) (15%), [Odin](https://github.com/LambdaSection/Odin) (20%), [NeuroDose](https://github.com/Lemniscate-world/NeuroDose) (40%), [Aquarium](https://github.com/LambdaSection/Aquarium) (15%), Damon (10%), [Metatron](https://github.com/LambdaSection/Metatron) (15%), TokenWise (15%), Prompt2Model (0%), Automatons (15%), Onlook (0%), Verbose (10%), Vault (5%), Neural-Again (0%), Neural-Research (0%), NeuralDSL (0%), NeuralPaper (0%), Metatron-clean (35%), NeuralPrune (10%), github-profile (10%), Oblivion (40%), Haki (0%), KnowledgeOS (20%) |
-| **S-2 Quant-Search** | Trading Algorithmique, Modélisation Mathématique de Marchés | [OpenQuant](https://github.com/Lemniscate-world/OpenQuant) (74%), Console (15%) |
-| **S-3 Hackin Life** | Biohacking, Nootropiques, Sport, Discipline par Biologie | [EchoX](https://github.com/Lemniscate-world/EchoX) (22%), [Flow-Regulator](https://github.com/Lemniscate-world/Flow-Regulator) (5%), [Charmed](https://github.com/Lemniscate-world/Charmed) (15%), Thanatos (0%), [LifeTrack](https://github.com/Lemniscate-world/LifeTrack) (58%), bodydouble (15%), LifeStack (15%) |
-| **S-4 G&S Solutions** | Fintech | [Hermes](https://github.com/Lemniscate-world/Hermes) (25%), G&S Solutions (6%), Iroko (15%), Kapok (15%), FCI (0%), [Epure](https://github.com/Lemniscate-world/Epure) (50%), Forma (65%), DevisPro (10%) |
+| **S-1 User Lambda Enter Real AI** | AI, Réseaux de Neurones | [NeuralDBG](https://github.com/LambdaSection/NeuralDBG) (72%), NeuralDBG-Engine (32%), Neural-Agent (40%), Aladin (40%), [Astral](https://github.com/LambdaSection/Astral) (6%), [DataLint](https://github.com/LambdaSection/DataLint) (20%), [Odin](https://github.com/LambdaSection/Odin) (10%), [NeuroDose](https://github.com/Lemniscate-world/NeuroDose) (40%), [Aquarium](https://github.com/LambdaSection/Aquarium) (5%), Damon (10%), [Metatron](https://github.com/LambdaSection/Metatron) (5%), TokenWise (20%), Prompt2Model (0%), Automatons (6%), Onlook (0%), Verbose (0%), Vault (5%), Neural-Again (0%), Neural-Research (0%), NeuralDSL (0%), NeuralPaper (0%), Metatron-clean (35%), NeuralPrune (2%), github-profile (10%), Oblivion (40%), Haki (0%), KnowledgeOS (20%) |
+| **S-2 Quant-Search** | Trading Algorithmique, Modélisation Mathématique de Marchés | [OpenQuant](https://github.com/Lemniscate-world/OpenQuant) (64%), Console (15%) |
+| **S-3 Hackin Life** | Biohacking, Nootropiques, Sport, Discipline par Biologie | [EchoX](https://github.com/Lemniscate-world/EchoX) (12%), [Flow-Regulator](https://github.com/Lemniscate-world/Flow-Regulator) (5%), [Charmed](https://github.com/Lemniscate-world/Charmed) (15%), Thanatos (0%), [LifeTrack](https://github.com/Lemniscate-world/LifeTrack) (48%), bodydouble (15%), LifeStack (15%) |
+| **S-4 G&S Solutions** | Fintech | [Hermes](https://github.com/Lemniscate-world/Hermes) (25%), G&S Solutions (6%), Iroko (15%), Kapok (15%), FCI (0%), [Epure](https://github.com/Lemniscate-world/Epure) (50%), Forma (55%), DevisPro (10%) |
 | **S-5 Eclipse** | Ingénierie Informatique Aérospatiale | Bad Bunny (0%) |
-| **S-7 Helium Chain** | Blockchain, Crypto, Finance Décentralisée | [Helium](https://github.com/Lemniscate-world/Helium) (43%), GALT-Flatcoin-Concept (15%), POFS (0%) |
-| **S-8 AI8 (Algorithmic Intelligence 8)** | Algorithmes, Structures de Données | [Dissect](https://github.com/Lemniscate-world/Dissect) (30%), BloomDB (15%), Algoritmi (0%) |
+| **S-7 Helium Chain** | Blockchain, Crypto, Finance Décentralisée | [Helium](https://github.com/Lemniscate-world/Helium) (33%), GALT-Flatcoin-Concept (15%), POFS (0%) |
+| **S-8 AI8 (Algorithmic Intelligence 8)** | Algorithmes, Structures de Données | [Dissect](https://github.com/Lemniscate-world/Dissect) (20%), BloomDB (15%), Algoritmi (0%) |
 | **S-9 Network Euler** | Gestion d'entreprise, Automatisations, DevOps | [KuroGuardian](https://github.com/Lemniscate-world/KuroGuardian) (8%), lambda-ESN (0%) |
 | **S-11 SaaS X** | Création Automatisée et Rapide avec Gestion de SaaS | SaasX (10%), OpenCMO (0%) |
-| **S-12 Hypatia** | Recherches Avancées en Physique & Mathématiques | [AEther](https://github.com/Lemniscate-world/AEther) (15%), Logical Calculus (0%), Math. Theorization of Linguistics (0%), [Project-Dirac](https://github.com/Lemniscate-world/Project-Dirac) (15%), SOLARIS (15%) |
+| **S-12 Hypatia** | Recherches Avancées en Physique & Mathématiques | [AEther](https://github.com/Lemniscate-world/AEther) (5%), Logical Calculus (0%), Math. Theorization of Linguistics (0%), [Project-Dirac](https://github.com/Lemniscate-world/Project-Dirac) (15%), SOLARIS (5%) |
 | **S-13 Dexter.pwn** | Hacking Éthique, CTFs, Découverte de Failles Zero Day | Sybil (10%) |
 | **S-14 Charles** | BeatMaking, Art, Poésie, NFTs, Expériences Audio-Visuelles | [OpenMind](https://github.com/Lemniscate-world/OpenMind) (15%), Audio Room Visualizer (0%), Interpoem (0%), [Charles](https://github.com/Lemniscate-world/Charles) (0%), Journaux (0%), driftscape (15%) |
 | **S-15 XCAD** | CAD, Génie Civil et Électromécanique | Mori (0%) |
@@ -83,10 +83,10 @@ Active progress across 15 active sections (74 projects) under **[LambdaSection](
 - **[OpenQuant](https://github.com/Lemniscate-world/OpenQuant)** (Quantitative Finance) **[64% - Actif]**
   Trading quantitatif avec MiroFish (swarm LLM). 18+ fichiers de test, backtest harness + 1-year Gold validation. v0.3.0-kuro.
 
-- **[LifeTrack](https://github.com/Lemniscate-world/LifeTrack)** (Biohacking, Quantified Self) **[65% - Actif]**
+- **[LifeTrack](https://github.com/Lemniscate-world/LifeTrack)** (Biohacking, Quantified Self) **[48% - Actif]**
   Desktop habit tracker (Tauri v2 + React 19). 559 tests, 14 types de donnees, Ollama AI local, 7-location auto-backup, urge surfing. v0.3.2.
 
-- **[Charmed](https://github.com/Lemniscate-world/Charmed)** (Biohacking, UX) **[0% - Pivot]**
+- **[Charmed](https://github.com/Lemniscate-world/Charmed)** (Biohacking, UX) **[15% - Pivot]**
   Smart Spotify alarm clock ARRETE (viabilite remise en cause). Phase recherche nouveau probleme.
 
 - **[Dissect](https://github.com/Lemniscate-world/Dissect)** (AI Orchestration) **[20% - Actif]**
@@ -269,7 +269,7 @@ Always More is coming soon ...
 
 ## Intégration continue — état des repos
 
-Scan du 2026-12-30T14:59:36+00:00 · **38/41 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
+Scan du 2026-12-30T16:32:48+00:00 · **38/40 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
 
 | Repo | CI | Détail |
 |------|----|--------|
@@ -282,6 +282,6 @@ Scan du 2026-12-30T14:59:36+00:00 · **38/41 checks verts** · 6 repo(s) sans CI
 | [LambdaSection/TokenWise](https://github.com/LambdaSection/TokenWise/actions) | 🟢 | 4 workflow(s) OK |
 | [Lemniscate-world/Lemniscate-world](https://github.com/Lemniscate-world/Lemniscate-world/actions) | 🟢 | 3 workflow(s) OK |
 | [Lemniscate-world/LifeTrack](https://github.com/Lemniscate-world/LifeTrack/actions) | 🟢 | 2 workflow(s) OK |
-| [Lemniscate-world/kuro-rules](https://github.com/Lemniscate-world/kuro-rules/actions) | 🟢 | 4 workflow(s) OK |
+| [Lemniscate-world/kuro-rules](https://github.com/Lemniscate-world/kuro-rules/actions) | 🟢 | 3 workflow(s) OK |
 
 <!-- CI-GUARDIAN:END -->
