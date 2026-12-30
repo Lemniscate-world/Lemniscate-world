@@ -114,22 +114,22 @@ Active progress across 15 organizational nodes under **[LambdaSection](https://g
 <!-- KURO-SKILLS:START -->
 _Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-30_
 
-- **Python** `██████░░░░` **60%** — 17 repo(s) · 55 commits 90j · CI 83% vert
+- **Python** `██████░░░░` **60%** — 17 repo(s) · 59 commits 90j · CI 100% vert
+- **GitHub Actions** 🆕 `████░░░░░░` **35%** — 17 repo(s) · 59 commits 90j · CI 100% vert
 - **TypeScript** `████░░░░░░` **35%** — 5 repo(s) · 2 commits 90j · CI 100% vert
-- **GitHub Actions** 🆕 `███░░░░░░░` **30%** — 17 repo(s) · 55 commits 90j · CI 86% vert
-- **HTML** `██░░░░░░░░` **25%** — 9 repo(s) · 42 commits 90j · CI 67% vert
+- **HTML** `██░░░░░░░░` **25%** — 9 repo(s) · 46 commits 90j · CI 100% vert
 - **CSS** `██░░░░░░░░` **25%** — 8 repo(s) · 13 commits 90j · CI 100% vert
-- **Pytest** `██░░░░░░░░` **25%** — 8 repo(s) · 48 commits 90j · CI 67% vert
+- **Pytest** `██░░░░░░░░` **25%** — 8 repo(s) · 52 commits 90j · CI 100% vert
 - **JavaScript** `██░░░░░░░░` **20%** — 5 repo(s) · 12 commits 90j · CI 100% vert
 - **PyTorch** `██░░░░░░░░` **20%** — 5 repo(s) · 16 commits 90j · CI 100% vert
 - **PowerShell** `██░░░░░░░░` **20%** — 4 repo(s) · 4 commits 90j · CI 100% vert
 - **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 13 commits 90j · CI 100% vert
+- **NumPy** `██░░░░░░░░` **20%** — 3 repo(s) · 42 commits 90j · CI 100% vert
+- **Pandas** `██░░░░░░░░` **20%** — 2 repo(s) · 31 commits 90j · CI 100% vert
+- **SciPy** `██░░░░░░░░` **20%** — 2 repo(s) · 31 commits 90j · CI 100% vert
 - **Rust** `██░░░░░░░░` **15%** — 4 repo(s) · 3 commits 90j · CI 100% vert
 - **Tailwind** `██░░░░░░░░` **15%** — 4 repo(s) · 2 commits 90j · CI 100% vert
-- **Vite** `██░░░░░░░░` **15%** — 4 repo(s) · 1 commits 90j · CI 100% vert
-- **NumPy** `██░░░░░░░░` **15%** — 3 repo(s) · 38 commits 90j · CI 50% vert
-- **React** `██░░░░░░░░` **15%** — 3 repo(s) · 0 commits 90j · CI 100% vert
-- _+ 17 autres : FastAPI, LangChain, Shell, Transformers, Flask, Next.js, Nginx, Optuna, Plotly, Selenium, Statsmodels, Streamlit, TensorFlow, Vitest, scikit-learn, Pandas, SciPy_
+- _+ 17 autres : Vite, React, FastAPI, LangChain, Shell, Transformers, Flask, Next.js, Nginx, Optuna, Plotly, Selenium, Statsmodels, Streamlit, TensorFlow, Vitest, scikit-learn_
 <!-- KURO-SKILLS:END -->
 
 [![My Skills](https://skillicons.dev/icons?i=python,html,tensorflow,git,bash,d3,css,ts,replit,react,qt,pnpm,npm,flask,latex,github,linux,py,regex,svg,ubuntu,twitter,vercel,vscode,windows,md,debian,docker,githubactions,linkedin,obsidian,pytorch,js,haskell,electron,nextjs,c,dart,flutter,vite,r,fastapi,kali,nginx,scala,supabase,tailwind&perline=30)](https://skillicons.dev)
@@ -264,14 +264,14 @@ Always More is coming soon ...
 
 ## Intégration continue — état des repos
 
-Scan du 2026-12-30T12:02:35+00:00 · **37/41 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
+Scan du 2026-12-30T12:35:37+00:00 · **38/41 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
 
 | Repo | CI | Détail |
 |------|----|--------|
-| [LambdaSection/Datalint](https://github.com/LambdaSection/Datalint/actions) | 🔴 | Publish to PyPI |
 | [Lemniscate-world/Horcruxe-Labs](https://github.com/Lemniscate-world/Horcruxe-Labs/actions) | 🔴 | research-guardrails, release-please |
 | [LambdaSection/Astral](https://github.com/LambdaSection/Astral/actions) | 🟢 | 1 workflow(s) OK |
 | [LambdaSection/Automatons](https://github.com/LambdaSection/Automatons/actions) | 🟢 | 1 workflow(s) OK |
+| [LambdaSection/Datalint](https://github.com/LambdaSection/Datalint/actions) | 🟢 | 7 workflow(s) OK |
 | [LambdaSection/Metatron](https://github.com/LambdaSection/Metatron/actions) | 🟢 | 1 workflow(s) OK |
 | [LambdaSection/NeuralDBG](https://github.com/LambdaSection/NeuralDBG/actions) | 🟢 | 15 workflow(s) OK |
 | [LambdaSection/TokenWise](https://github.com/LambdaSection/TokenWise/actions) | 🟢 | 4 workflow(s) OK |

@@ -18,9 +18,9 @@ projects: 72
 
 | Projet | Dernier commit | Branche | Tests | LOC | 30j | Dirty |
 |--------|---------------|---------|-------|-----|-----|-------|
-| **DataLint** | 2026-12-30 `7b795fd` Merge pull request #17 from LambdaSection/fix/pypi | main | 10 (99 funcs) | 0 | 21 |  |
+| **DataLint** | 2026-12-30 `e575d74` Merge pull request #21 from LambdaSection/docs/pyp | main | 10 (99 funcs) | 0 | 25 |  |
 | **TokenWise** | 2026-12-30 `e0a6ba8` chore(rules): sync compliance, redirectors and man | master | 2 (19 funcs) | 0 | 3 |  |
-| **NeuralDBG** | 2026-12-29 `ab505bf` fix(docs): markdownlint cleanup for moved docs and | main | 50 (202 funcs) | 0 | 5 |  |
+| **NeuralDBG** | 2026-12-29 `ab505bf` fix(docs): markdownlint cleanup for moved docs and | main | 50 (124 funcs) | 0 | 5 |  |
 | **AEther** | 2026-10-08 `5143602` docs(aether): demo Pages + checklist + README CTA  | main | 0 (0 funcs) | 0 | 0 |  |
 | **Helium** | 2026-10-07 `570fbe1` feat(s1): compute Market API + auth token + worklo | main | 0 (0 funcs) | 0 | 0 |  |
 | **Neural-Agent** | 2026-10-07 `bc688c1` chore(ci): add release-please for automated versio | master | 11 (92 funcs) | 0 | 0 |  |
@@ -30,7 +30,7 @@ projects: 72
 | **Astral** | 2026-10-04 `192648c` chore(rules): sync compliance + manifest [kuro syn | main | 0 (0 funcs) | 0 | 0 |  |
 | **Automatons** | 2026-10-04 `d3d36ee` chore(rules): sync compliance + manifest [kuro syn | main | 3 (20 funcs) | 0 | 0 |  |
 | **Forma** | 2026-10-04 `ab09bf4` chore(rules): sync compliance + manifest [kuro syn | master | 13 (203 funcs) | 0 | 0 |  |
-| **OpenQuant** | 2026-10-03 `4100b92` fix(quant): revue S3 + pilotage 100% Discord (revu | main | 84 (204 funcs) | 0 | 0 |  |
+| **OpenQuant** | 2026-10-03 `4100b92` fix(quant): revue S3 + pilotage 100% Discord (revu | main | 84 (237 funcs) | 0 | 0 |  |
 | **LifeTrack** | 2026-09-14 `a45b80c` fix(ci): compliance R76 + eslint no-undef (minimal | master | 0 (0 funcs) | 0 | 0 |  |
 | **Aquarium** | 2026-08-26 `6c917bf` chore(rules): synchro redirector 52 regles + workf | main | 0 (0 funcs) | 0 | 0 |  |
 | **EchoX** | 2026-08-26 `a1fa54c` fix(compliance): untrack protected files (R76) [ku | main | 5 (48 funcs) | 0 | 0 |  |
@@ -41,7 +41,7 @@ projects: 72
 ## Projets actifs (7j)
 
 - **NeuralDBG** `ab505bf` 2026-12-29: _fix(docs): markdownlint cleanup for moved docs and exclude g_ — 72% Actif (5 commits 30j)
-- **DataLint** `7b795fd` 2026-12-30: _Merge pull request #17 from LambdaSection/fix/pypi-trusted-p_ — 20% En Pause (21 commits 30j)
+- **DataLint** `e575d74` 2026-12-30: _Merge pull request #21 from LambdaSection/docs/pypi-roadmap-_ — 20% En Pause (25 commits 30j)
 - **TokenWise** `e0a6ba8` 2026-12-30: _chore(rules): sync compliance, redirectors and manifest_ — 20% En Pause (3 commits 30j)
 
 ## Verite
