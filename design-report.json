@@ -57,7 +57,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 146,
-    "snippet": "10.56px functional text \"Validation\" (below 11px floor)"
+    "snippet": "10.56px functional text \"En validation\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -67,7 +67,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 147,
-    "snippet": "10.56px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.56px functional text \"Prototypes\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -87,7 +87,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 149,
-    "snippet": "10.56px functional text \"Nouveau\" (below 11px floor)"
+    "snippet": "10.56px functional text \"Nouveaux\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -97,7 +97,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 150,
-    "snippet": "10.56px functional text \"Archives\" (below 11px floor)"
+    "snippet": "10.56px functional text \"Archivés\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -147,7 +147,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 195,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -197,7 +197,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 201,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -207,7 +207,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 202,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -217,7 +217,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 203,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -237,7 +237,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 205,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -257,7 +257,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 207,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -267,7 +267,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 208,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -277,7 +277,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 209,
-    "snippet": "10.08px functional text \"Validation\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En validation\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -287,7 +287,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 210,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -297,7 +297,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 211,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -307,7 +307,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 212,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -327,7 +327,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 214,
-    "snippet": "10.08px functional text \"Archive\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -337,7 +337,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 215,
-    "snippet": "10.08px functional text \"Archive\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -347,7 +347,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 216,
-    "snippet": "10.08px functional text \"Archive\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -357,7 +357,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 217,
-    "snippet": "10.08px functional text \"Archive\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -377,7 +377,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 219,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -407,7 +407,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 222,
-    "snippet": "10.08px functional text \"Archive\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -417,7 +417,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 223,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -457,7 +457,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 240,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -477,7 +477,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 243,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -517,7 +517,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 260,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -527,7 +527,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 262,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -557,7 +557,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 265,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -577,7 +577,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 267,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -587,7 +587,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 268,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -627,7 +627,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 285,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -637,7 +637,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 287,
-    "snippet": "10.08px functional text \"Validation\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En validation\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -657,7 +657,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 289,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -667,7 +667,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 290,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -677,7 +677,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 291,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -707,7 +707,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 294,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -747,7 +747,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 311,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -757,7 +757,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 313,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -797,7 +797,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 330,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -817,7 +817,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 333,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -827,7 +827,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 334,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -867,7 +867,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 351,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -877,7 +877,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 353,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -887,7 +887,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 354,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -897,7 +897,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 355,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -937,7 +937,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 372,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -957,7 +957,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 375,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -997,7 +997,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 392,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1017,7 +1017,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 395,
-    "snippet": "10.08px functional text \"Archive (2026-09-28)\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Archivé (2026-09-28)\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1057,7 +1057,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 412,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1067,7 +1067,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 414,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1097,7 +1097,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 417,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1107,7 +1107,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 418,
-    "snippet": "10.08px functional text \"En Pause\" (below 11px floor)"
+    "snippet": "10.08px functional text \"En pause\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1147,7 +1147,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 435,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1197,7 +1197,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 454,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1217,7 +1217,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 457,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1227,7 +1227,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 458,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1237,7 +1237,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 459,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1247,7 +1247,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 460,
-    "snippet": "10.08px functional text \"Archive\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Archivé\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1257,7 +1257,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 461,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1297,7 +1297,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 478,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1307,7 +1307,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 480,
-    "snippet": "10.08px functional text \"Prototypage\" (below 11px floor)"
+    "snippet": "10.08px functional text \"Prototype\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1347,7 +1347,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 497,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1407,7 +1407,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 517,
-    "snippet": "10.24px functional text \"Description\" (below 11px floor)"
+    "snippet": "10.24px functional text \"À quoi ça sert\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1622,7 +1622,7 @@
     "category": "slop",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 0,
-    "snippet": "58 em-dashes in body text",
+    "snippet": "51 em-dashes in body text",
     "advisory": true
   }
 ]
