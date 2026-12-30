@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:35:37+00:00",
+  "generated_at": "2026-12-30T14:59:36+00:00",
   "overall": "red",
   "repos": [
     {
@@ -141,20 +141,20 @@
       "health": "green",
       "workflows": [
         {
+          "name": "Validation Pipeline (R108)",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52763504883",
+          "updated_at": "2026-12-30T13:52:10Z"
+        },
+        {
           "name": "Kuro Rules Compliance",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
           "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52561616446",
           "updated_at": "2026-12-29T16:16:30Z"
-        },
-        {
-          "name": "Validation Pipeline (R108)",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52544031572",
-          "updated_at": "2026-12-29T14:44:37Z"
         },
         {
           "name": "Security Scans (Bandit, Safety & Trivy)",
@@ -309,16 +309,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52746040198",
-          "updated_at": "2026-12-30T12:04:37Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52751331127",
+          "updated_at": "2026-12-30T12:37:36Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52746039181",
-          "updated_at": "2026-12-30T12:04:55Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52751330195",
+          "updated_at": "2026-12-30T12:37:34Z"
         },
         {
           "name": "Scheduled",
@@ -361,8 +361,8 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52750948533",
-          "updated_at": "2026-12-30T12:34:34Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52775466410",
+          "updated_at": "2026-12-30T14:58:50Z"
         },
         {
           "name": "kuro-rules-guard",
