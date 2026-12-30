@@ -1,104 +1,194 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>λ-Section-8 — AI8 (Algorithmic Intelligence 8) — Monde S-8</title>
-<style>  :root {
-    --paper: #faf9f6; --surface: #ffffff; --ink: #141312; --muted: #57534e; --subtle: #78716c;
-    --hair: #e5e3dc; --zebra: #f6f5f0; --hover: #eeece5;
-    --serif: Georgia, 'Times New Roman', serif;
-    --mono: ui-monospace, 'Cascadia Mono', 'SF Mono', Consolas, Menlo, monospace;
-    --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
-    /* R108 rampe typographique : planchere anti-slop (>=11px fonctionnel, >=12px meta) */
-    --fs-micro: 0.8125rem; /* 13px - titres de micro-blocs, labels */
-    --fs-meta: 0.75rem;    /* 12px - colophon, footer, meta, badges */
-    --fs-body: 0.875rem;   /* 14px - corps secondaire */
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  /* R108 : plancher de lisibilite applique aux tokens fonctionnels. */
-  .badge, th, .stat-label, .ci-head, .qs-title, .footer { line-height: 1.35; }
-
-  body { background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.6; padding: 2.5rem 1.25rem 4.5rem; max-width: 1060px; margin: 0 auto; -webkit-font-smoothing: antialiased; }
-  .over { font-family: var(--mono); font-size: var(--fs-meta); letter-spacing: 0.04em; color: var(--muted); }
-  h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(2.2rem, 6vw, 3.4rem); letter-spacing: -0.01em; line-height: 1.05; margin: 0.35rem 0 0.4rem; }
-  .standfirst { color: var(--muted); font-size: 0.95rem; max-width: 60ch; }
-  .rule { border: 0; border-top: 2px solid var(--ink); margin: 1.2rem 0 0; }
-  .rule-thin { border: 0; border-top: 1px solid var(--ink); margin-top: 3px; margin-bottom: 1.4rem; }
-  .index-nav { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); margin-bottom: 1.6rem; line-height: 2.1; }
-  .index-nav a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hair); }
-  .index-nav a:hover { border-bottom-color: var(--ink); }
-  .index-nav .sep { color: var(--hair); margin: 0 0.45em; }
-  .toolbar { display: flex; gap: 1rem; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-bottom: 0.8rem; }
-  .colophon { font-family: var(--mono); font-size: var(--fs-meta); color: var(--muted); }
-  .colophon a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hair); }
-  .colophon a:hover { border-bottom-color: var(--ink); }
-  .filter input { width: min(340px, 100%); padding: 0.5rem 0.75rem; border: 1px solid var(--hair); border-radius: 6px; background: var(--surface); font-family: var(--mono); font-size: 0.8rem; color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,0.02); transition: border-color 150ms ease; }
-  .filter input:focus { outline: none; border-color: var(--ink); }
-  .filter input::placeholder { color: var(--subtle); }
-  .stats { display: flex; flex-wrap: wrap; background: var(--surface); border: 1px solid var(--hair); border-radius: 6px; padding: 0.6rem 0; margin-bottom: 1.2rem; box-shadow: 0 1px 3px rgba(0,0,0,0.02); }
-  .stat { padding: 0.4rem 1.4rem; border-right: 1px solid var(--hair); }
-  .stat:last-child { border-right: 0; }
-  .stat-val { font-family: var(--mono); font-size: 1.4rem; font-weight: 500; line-height: 1.15; color: var(--ink); }
-  .stat-label { font-family: var(--mono); font-size: var(--fs-meta); letter-spacing: 0.1em; color: var(--muted); }
-  .ci-box { background: var(--surface); border: 1px solid rgba(20,19,18,0.07); border-radius: 6px; padding: 1rem 1.3rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.02); }
-  .ci-head { font-family: var(--mono); font-size: var(--fs-meta); font-weight: 600; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 0.4rem; }
-  .ci-box p { font-family: var(--mono); font-size: var(--fs-body); color: var(--muted); margin: 0.2rem 0; }
-  .ci-box a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hair); }
-  .ci-box a:hover { border-bottom-color: var(--ink); }
-  .ci-box .ok { color: #047857; font-weight: 600; }
-  .ci-box .fail { color: #b91c1c; font-weight: 600; }
-  h2 { font-family: var(--serif); font-size: 1.35rem; letter-spacing: -0.01em; margin: 2.6rem 0 0.15rem; display: flex; align-items: baseline; gap: 0.6rem; }
-  h2 .no { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); letter-spacing: 0.04em; }
-  h2 .count { font-family: var(--mono); font-size: var(--fs-meta); color: var(--muted); font-weight: 400; }
-  .section-theme { font-style: italic; color: var(--muted); font-size: 0.85rem; margin-bottom: 0.7rem; }
-  table { width: 100%; border-collapse: collapse; font-size: 0.86rem; background: var(--surface); border: 1px solid rgba(20,19,18,0.08); border-radius: 6px; overflow: hidden; }
-  th { font-family: var(--mono); font-weight: 600; text-align: left; font-size: var(--fs-meta); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); padding: 0.55rem 0.85rem; border-bottom: 1px solid var(--hair); background: var(--surface); }
-  td { padding: 0.55rem 0.85rem; border-bottom: 1px solid var(--hair); vertical-align: top; }
-  tr:last-child td { border-bottom: 0; }
-  tr:nth-child(even) td { background: var(--zebra); }
-  tr:hover td { background: var(--hover); }
-  .proj-name { white-space: nowrap; font-weight: 600; }
-  .proj-name a { color: var(--ink); text-decoration: none; border-bottom: 1px solid transparent; }
-  .proj-name a:hover { border-bottom-color: var(--ink); }
-  .proj-desc { color: var(--muted); font-size: var(--fs-body); max-width: 440px; }
-  .badge { display: inline-block; font-family: var(--mono); font-size: var(--fs-meta); font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; border: 1px solid var(--hair); border-radius: 4px; padding: 0.1rem 0.45rem; white-space: nowrap; background: var(--surface); color: var(--ink); }
-  .badge-actif { background: #ecfdf5; color: #065f46; border-color: #a7f3d0; }
-  .badge-validation { background: #eff6ff; color: #1e40af; border-color: #bfdbfe; }
-  .badge-proto { background: #fefce8; color: #854d0e; border-color: #fde047; }
-  .badge-recherche { background: #faf5ff; color: #6b21a8; border-color: #e9d5ff; }
-  .badge-nouveau { background: #f8fafc; color: #334155; border-color: #cbd5e1; }
-  .badge-archive { background: #f3f4f6; color: #4b5563; border-color: #d1d5db; }
-  .badge-outil { background: #f5f5f4; color: #57534e; border-color: #d6d3d1; }
-  .bar { display: inline-block; vertical-align: middle; height: 7px; width: 84px; border-radius: 4px; background: #e5e3dc; overflow: hidden; position: relative; }
-  .bar-fill { position: absolute; top: 0; left: 0; bottom: 0; background: var(--ink); border-radius: 4px; }
-  .pct { font-family: var(--mono); font-size: var(--fs-meta); margin-left: 0.5rem; color: var(--muted); display: inline-block; min-width: 2.4rem; }
-  .notice { background: var(--surface); border: 1px solid rgba(20,19,18,0.07); border-radius: 6px; padding: 1.1rem 1.3rem; margin-top: 3rem; display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: baseline; justify-content: space-between; box-shadow: 0 1px 3px rgba(0,0,0,0.02); }
-  .notice strong { font-family: var(--serif); font-size: 1.02rem; }
-  .notice p { color: var(--muted); font-size: 0.82rem; max-width: 52ch; }
-  .notice a { color: var(--ink); font-family: var(--mono); font-size: 0.78rem; border-bottom: 1px solid var(--ink); text-decoration: none; white-space: nowrap; }
-  .footer { margin-top: 3.5rem; padding-top: 0.8rem; border-top: 1px solid var(--hair); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; font-family: var(--mono); font-size: var(--fs-meta); color: var(--muted); }
-  .footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--hair); }
-  .footer a:hover { border-bottom-color: var(--ink); }
-  a { color: inherit; }
-  .quickstarts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 0.75rem; margin: 0.8rem 0 1.5rem; }
-  .quickstart { background: var(--surface); border: 1px solid rgba(20,19,18,0.07); border-radius: 6px; padding: 0.8rem 1rem; font-family: var(--mono); font-size: 0.78rem; box-shadow: 0 1px 3px rgba(0,0,0,0.02); }
-  .quickstart .qs-title { display: block; color: var(--muted); font-size: var(--fs-meta); letter-spacing: 0.04em; margin-bottom: 0.35rem; font-weight: 600; }
-  .quickstart code { background: var(--zebra); padding: 0.15rem 0.4rem; border-radius: 4px; border: 1px solid var(--hair); font-size: var(--fs-body); }
-  .quickstart a { color: var(--ink); border-bottom: 1px solid var(--hair); }
-  .quickstart a:hover { border-bottom-color: var(--ink); }
-  @media (max-width: 700px) { .proj-desc { display: none; } td { padding: 0.5rem 0.4rem; } }
+<style>:root {
+  --bg: #ffffff; --ink: #0b0b0b; --muted: #525252; --subtle: #737373;
+  --line: #e4e4e4; --line-2: #b8b8b8; --panel: #fafafa;
+  --serif: Georgia, 'Times New Roman', serif;
+  --mono: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, Menlo, monospace;
+  --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+  --fs-meta: 0.72rem; --fs-body: 0.875rem;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; background: var(--bg); }
+body { background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px 56px; }
+.topbar { max-width: 1120px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; gap: 18px; border-bottom: 1px solid var(--ink); flex-wrap: wrap; }
+.brand { font-family: var(--serif); font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; text-decoration: none; }
+.topnav { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; font-size: 0.78rem; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.06em; }
+.topnav a { text-decoration: none; color: var(--muted); border-bottom: 1px solid transparent; padding-bottom: 2px; }
+.topnav a:hover { color: var(--ink); border-color: var(--ink); }
+.lang-switch { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--ink); padding: 2px 4px; }
+.lang-switch button { border: 0; background: transparent; color: var(--muted); font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.08em; padding: 3px 7px; cursor: pointer; }
+.lang-switch button.active { background: var(--ink); color: #fff; }
+.lang-switch button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.hero { padding: 58px 0 10px; }
+.over, .colophon { font-family: var(--mono); font-size: var(--fs-meta); letter-spacing: 0.07em; color: var(--muted); }
+h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(2.4rem, 6.6vw, 4.25rem); letter-spacing: -0.025em; line-height: 0.98; margin: 14px 0 18px; }
+.standfirst { color: var(--muted); font-size: 1rem; max-width: 64ch; }
+.rule { border: 0; border-top: 2px solid var(--ink); margin: 34px 0 0; }
+.rule-thin { border: 0; border-top: 1px solid var(--ink); margin: 3px 0 26px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); border-top: 1px solid var(--ink); border-left: 1px solid var(--line); margin: 0 0 18px; }
+.stat { padding: 16px 14px 14px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stat-val { font-family: var(--serif); font-size: 2.15rem; font-weight: 700; line-height: 1; letter-spacing: -0.02em; }
+.stat-label { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-top: 8px; }
+.meta-line { margin: 0 0 26px; font-family: var(--mono); font-size: var(--fs-meta); color: var(--muted); }
+.meta-line a { text-decoration: none; border-bottom: 1px solid var(--line-2); }
+.meta-line a:hover { border-color: var(--ink); }
+.ci-box { border: 1px solid var(--line); background: var(--panel); margin: 0 0 26px; }
+.ci-box summary { cursor: pointer; list-style: none; padding: 12px 16px; font-family: var(--mono); font-size: var(--fs-meta); letter-spacing: 0.04em; color: var(--muted); display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.ci-box summary::-webkit-details-marker { display: none; }
+.ci-box summary:after { content: "+"; font-size: 1rem; color: var(--ink); }
+.ci-box[open] summary:after { content: "−"; }
+.ci-inner { padding: 0 16px 14px; font-family: var(--mono); font-size: 0.75rem; color: var(--muted); }
+.ci-inner p { margin: 0.2rem 0; }
+.ci-inner .ok { color: var(--ink); }
+.ci-inner .fail { color: var(--ink); text-decoration: underline; }
+.ci-inner a { text-decoration: none; border-bottom: 1px solid var(--line-2); }
+.ci-rows { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 24px; margin-top: 8px; }
+.toolbar { display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin: 0 0 16px; }
+.filter { flex: 1; min-width: 220px; max-width: 420px; }
+.filter input { width: 100%; padding: 11px 13px; border: 1px solid var(--ink); border-radius: 0; background: #fff; color: var(--ink); font-family: var(--mono); font-size: 0.78rem; }
+.filter input::placeholder { color: var(--subtle); }
+.filter input:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+.index-nav { font-family: var(--mono); font-size: 0.7rem; color: var(--muted); margin: 0 0 22px; line-height: 2.15; display: flex; flex-wrap: wrap; gap: 0 6px; }
+.index-nav a { text-decoration: none; color: var(--ink); border-bottom: 1px solid var(--line-2); padding-bottom: 1px; }
+.index-nav a:hover { border-color: var(--ink); }
+.index-nav .sep { color: var(--line-2); }
+.quickstarts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); border: 1px solid var(--line); margin: 0 0 34px; }
+.quickstart { padding: 14px 16px; font-family: var(--mono); font-size: 0.74rem; border-right: 1px solid var(--line); }
+.quickstart:last-child { border-right: 0; }
+.quickstart .qs-title { display: block; color: var(--muted); font-size: 0.68rem; letter-spacing: 0.04em; margin-bottom: 6px; text-transform: uppercase; }
+.quickstart code { background: var(--panel); padding: 4px 7px; border: 1px solid var(--line); font-size: 0.75rem; }
+.quickstart a { text-decoration: none; border-bottom: 1px solid var(--line-2); margin-left: 6px; }
+.section-block { margin: 0 0 46px; scroll-margin-top: 22px; }
+.sec-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; border-top: 2px solid var(--ink); padding-top: 16px; margin-bottom: 4px; }
+.sec-no { font-family: var(--mono); font-size: var(--fs-meta); color: var(--muted); letter-spacing: 0.08em; }
+h2 { font-family: var(--serif); font-weight: 700; font-size: 1.45rem; letter-spacing: -0.01em; }
+.sec-count { font-family: var(--mono); font-size: var(--fs-meta); color: var(--muted); margin-left: auto; }
+.section-theme { font-style: italic; color: var(--muted); font-size: 0.84rem; margin: 0 0 14px; }
+table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+thead th { font-family: var(--mono); font-weight: 500; text-align: left; font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--subtle); padding: 8px 10px; border-bottom: 1px solid var(--ink); }
+thead th:nth-child(1) { width: 25%; } thead th:nth-child(2) { width: 15%; } thead th:nth-child(3) { width: 13%; }
+td { padding: 12px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tbody tr:hover td { background: #fafafa; }
+.proj-name { font-weight: 600; line-height: 1.35; }
+.proj-name a { text-decoration: none; border-bottom: 1px solid transparent; }
+.proj-name a:hover { border-color: var(--ink); }
+.proj-desc { color: var(--muted); font-size: 0.82rem; line-height: 1.55; max-width: 520px; }
+.bar { display: inline-block; vertical-align: middle; height: 5px; width: 76px; background: var(--line); overflow: hidden; }
+.bar-fill { display: block; height: 100%; background: var(--ink); }
+.pct { font-family: var(--mono); font-size: 0.69rem; color: var(--muted); margin-left: 7px; display: inline-block; min-width: 2.3rem; }
+.badge { display: inline-block; font-family: var(--mono); font-size: 0.63rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; padding: 3px 7px; border: 1px solid var(--line-2); color: var(--ink); background: #fff; white-space: nowrap; }
+.badge-actif { background: var(--ink); color: #fff; border-color: var(--ink); }
+.badge-validation { border-color: var(--ink); }
+.badge-archive { color: var(--muted); border-style: dashed; }
+.notice { border: 1px solid var(--ink); padding: 18px 20px; margin: 10px 0 40px; }
+.notice strong { font-family: var(--serif); font-size: 1.05rem; }
+.notice p { color: var(--muted); font-size: 0.82rem; max-width: 62ch; margin-top: 4px; }
+.world-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); border-top: 2px solid var(--ink); border-left: 1px solid var(--line); }
+.world-card { display: block; text-decoration: none; padding: 22px 20px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background 0.15s ease, color 0.15s ease; }
+.world-card:hover { background: var(--ink); color: #fff; }
+.world-card:hover .world-tagline, .world-card:hover .world-meta { color: #d4d4d4; }
+.world-id { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.12em; color: var(--muted); }
+.world-title { font-family: var(--serif); font-size: 1.22rem; font-weight: 700; line-height: 1.2; margin: 8px 0; }
+.world-tagline { color: var(--muted); font-size: 0.8rem; font-style: italic; line-height: 1.5; }
+.world-meta { font-family: var(--mono); font-size: 0.67rem; color: var(--ink); margin-top: 12px; }
+.footer { margin-top: 48px; padding: 18px 0 0; border-top: 1px solid var(--ink); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-family: var(--mono); font-size: var(--fs-meta); color: var(--muted); }
+.footer a { text-decoration: none; border-bottom: 1px solid var(--line-2); }
+.back-link { display: inline-block; font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; text-decoration: none; border-bottom: 1px solid var(--line-2); margin-bottom: 28px; }
+.back-link:hover { border-color: var(--ink); }
+.note-inline { font-family: var(--mono); font-size: 0.68rem; color: var(--muted); }
+@media (max-width: 760px) {
+  .wrap { padding: 0 16px 44px; } .topbar { padding: 14px 16px; }
+  .hero { padding-top: 38px; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  thead { display: none; }
+  table, tbody, tr, td { display: block; width: 100%; }
+  tbody tr { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  td { border: 0; padding: 2px 0; }
+  td.proj-name { font-size: 1rem; margin-bottom: 5px; }
+  td.proj-desc { max-width: none; margin-top: 5px; }
+  .quickstart { border-right: 0; border-bottom: 1px solid var(--line); }
+  .quickstart:last-child { border-bottom: 0; }
+  .sec-count { margin-left: 0; }
+  .footer { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+@media print { .topbar, .toolbar, .index-nav, .quickstarts, .notice, .lang-switch { display: none; } body { font-size: 11pt; } }
 </style>
+<script>try{if(localStorage.getItem("kuro-lang")==="en")document.documentElement.lang="en"}catch(e){}</script>
   <script data-goatcounter="https://gad.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</head><body>
-<p class="over">Monde S-8</p>
-<h1>λ-Section-8 — AI8 (Algorithmic Intelligence 8)</h1>
-<p class="section-theme">Algorithmes, Structures de Données</p>
-<p class="standfirst">Algorithmes, structures, visualisation</p>
+</head>
+<body data-title-fr="λ-Section-8 — AI8 (Algorithmic Intelligence 8) — Monde S-8" data-title-en="λ-Section-8 — AI8 (Algorithmic Intelligence 8) — World S-8">
+<header class="topbar"><a class="brand" href="../../">λ lambda-Section</a><nav class="topnav"><a href="../../sections/" data-i18n="nav_worlds">Mondes</a><a href="../../blog/" data-i18n="nav_blog">Blog</a><a href="https://github.com/Lemniscate-world" target="_blank" rel="noopener">GitHub</a><div class="lang-switch" role="group" aria-label="Langue / Language"><button type="button" data-lang-btn="fr" class="active" aria-pressed="true">FR</button><button type="button" data-lang-btn="en" aria-pressed="false">EN</button></div></nav></header>
+<main class="wrap">
+<a class="back-link" href="../../" data-i18n="back_registry">retour au registre</a>
+<p class="over"><span data-i18n="world">Monde</span> S-8</p>
+<h1 data-fr="λ-Section-8 — AI8 (Algorithmic Intelligence 8)" data-en="λ-Section-8 — AI8 (Algorithmic Intelligence 8)">λ-Section-8 — AI8 (Algorithmic Intelligence 8)</h1>
+<p class="section-theme" data-fr="Algorithmes, Structures de Données" data-en="Algorithms, Data Structures">Algorithmes, Structures de Données</p>
+<p class="standfirst" data-fr="Algorithmes, structures, visualisation" data-en="Algorithms, data structures, visualization">Algorithmes, structures, visualisation</p>
 <hr class="rule"><hr class="rule-thin">
-<div class="stats"><div class="stat"><div class="stat-val">3</div><div class="stat-label">Projets</div></div>
-<div class="stat"><div class="stat-val">11%</div><div class="stat-label">Moyen</div></div>
-<div class="stat"><div class="stat-val">0</div><div class="stat-label">70%+</div></div></div>
-<table><tr><th>Projet</th><th>Progression</th><th>Statut</th><th>Description</th></tr>
-<tr data-search="dissect en pause outil d'audit et de visualisation de l'orchestration des agents ia. 9 tests, branch: main. [git:2026-10-06 a2d2f27 &quot;fix(sonar): 5 findings high/critical (co...&quot;]"><td class="proj-name"><a href="https://github.com/Lemniscate-world/Dissect" target="_blank" rel="noopener">Dissect</a></td><td><span class="bar"><span class="bar-fill" style="width:20%"></span></span><span class="pct">20%</span></td><td><span class="badge badge-nouveau">En Pause</span></td><td class="proj-desc">Outil d'audit et de visualisation de l'orchestration des agents IA. 9 tests, branch: main. [git:2026-10-06 a2d2f27 "fix(sonar): 5 findings HIGH/CRITICAL (co..."]</td></tr>
-<tr data-search="bloomdb prototypage base de données pour stockage et gestion de données probabilistes."><td class="proj-name"><a href="https://github.com/search?q=BloomDB+user%3ALemniscate-world+user%3ALambdaSection&type=repositories" target="_blank" rel="noopener">BloomDB</a></td><td><span class="bar"><span class="bar-fill" style="width:15%"></span></span><span class="pct">15%</span></td><td><span class="badge badge-proto">Prototypage</span></td><td class="proj-desc">Base de données pour stockage et gestion de données probabilistes.</td></tr>
-<tr data-search="algoritmi prototypage dérivé de dissect, centré sur la visualisation des algorithmes."><td class="proj-name"><a href="https://github.com/search?q=Algoritmi+user%3ALemniscate-world+user%3ALambdaSection&type=repositories" target="_blank" rel="noopener">Algoritmi</a></td><td><span class="bar"><span class="bar-fill" style="width:0%"></span></span><span class="pct">0%</span></td><td><span class="badge badge-proto">Prototypage</span></td><td class="proj-desc">Dérivé de Dissect, centré sur la visualisation des algorithmes.</td></tr>
-</table>
-<p class="colophon" style="margin-top:1.6rem;">Relevé du 30 Decembre 2026 · <a href="../../">registre complet</a> · <a href="../">mondes</a></p>
-<div class="footer"><p>λ lambda-Section &copy; 2026</p><p>Monde S-8</p></div></body></html>
+<div class="stats"><div class="stat"><div class="stat-val">3</div><div class="stat-label" data-i18n="projects">projets</div></div><div class="stat"><div class="stat-val">11%</div><div class="stat-label" data-i18n="avg">Moyen</div></div><div class="stat"><div class="stat-val">0</div><div class="stat-label" data-i18n="over70">70%+</div></div></div>
+<table>
+<thead><tr>
+<th data-i18n="table_project">Projet</th>
+<th data-i18n="table_progress">Progression</th>
+<th data-i18n="table_status">Statut</th>
+<th data-i18n="table_desc">Description</th>
+</tr></thead><tbody>
+<tr data-search="dissect en pause paused outil d&#x27;audit et de visualisation de l&#x27;orchestration des agents ia. 9 tests, branch: main. [git:2026-10-06 a2d2f27 &amp;quot;fix(sonar): 5 findings high/critical (co...&amp;quot;] audit and visualization tool for ai agent orchestration. 9 tests, branch: main. "><td class="proj-name"><a href="https://github.com/Lemniscate-world/Dissect" target="_blank" rel="noopener">Dissect</a></td><td><span class="bar"><span class="bar-fill" style="width:20%"></span></span><span class="pct">20%</span></td><td><span class="badge badge-nouveau" data-fr="En Pause" data-en="Paused">En Pause</span></td><td class="proj-desc" data-fr="Outil d&#x27;audit et de visualisation de l&#x27;orchestration des agents IA. 9 tests, branch: main. [git:2026-10-06 a2d2f27 &quot;fix(sonar): 5 findings HIGH/CRITICAL (co...&quot;]" data-en="Audit and visualization tool for AI agent orchestration. 9 tests, branch: main.">Outil d&#x27;audit et de visualisation de l&#x27;orchestration des agents IA. 9 tests, branch: main. [git:2026-10-06 a2d2f27 &quot;fix(sonar): 5 findings HIGH/CRITICAL (co...&quot;]</td></tr>
+<tr data-search="bloomdb prototypage prototype base de données pour stockage et gestion de données probabilistes. database for storing and managing probabilistic data. "><td class="proj-name"><a href="https://github.com/search?q=BloomDB+user%3ALemniscate-world+user%3ALambdaSection&amp;type=repositories" target="_blank" rel="noopener">BloomDB</a></td><td><span class="bar"><span class="bar-fill" style="width:15%"></span></span><span class="pct">15%</span></td><td><span class="badge badge-proto" data-fr="Prototypage" data-en="Prototype">Prototypage</span></td><td class="proj-desc" data-fr="Base de données pour stockage et gestion de données probabilistes." data-en="Database for storing and managing probabilistic data.">Base de données pour stockage et gestion de données probabilistes.</td></tr>
+<tr data-search="algoritmi prototypage prototype dérivé de dissect, centré sur la visualisation des algorithmes. derived from dissect, focused on algorithm visualization. "><td class="proj-name"><a href="https://github.com/search?q=Algoritmi+user%3ALemniscate-world+user%3ALambdaSection&amp;type=repositories" target="_blank" rel="noopener">Algoritmi</a></td><td><span class="bar"><span class="bar-fill" style="width:0%"></span></span><span class="pct">0%</span></td><td><span class="badge badge-proto" data-fr="Prototypage" data-en="Prototype">Prototypage</span></td><td class="proj-desc" data-fr="Dérivé de Dissect, centré sur la visualisation des algorithmes." data-en="Derived from Dissect, focused on algorithm visualization.">Dérivé de Dissect, centré sur la visualisation des algorithmes.</td></tr>
+</tbody></table>
+<p class="colophon" style="margin-top:24px;"><span data-fr="Relevé du 30 Decembre 2026" data-en="Snapshot 30 December 2026">Relevé du 30 Decembre 2026</span> · <a href="../../" data-i18n="full_registry">registre complet</a> · <a href="../" data-i18n="nav_worlds">mondes</a></p>
+<footer class="footer"><p>λ lambda-Section &copy; 2026</p><p><span data-i18n="world">Monde</span> S-8</p></footer>
+</main>
+<script>
+const KURO_UI = {"fr": {"nav_sections": "Sections", "nav_worlds": "Mondes", "nav_blog": "Blog", "nav_github": "GitHub", "filter_placeholder": "Filtrer par nom, statut, description...", "lines": "lignes", "source": "source : Epingle_Projets.md", "profile": "profil GitHub", "back_registry": "retour au registre", "full_registry": "registre complet", "worlds": "mondes", "world": "Monde", "back": "Registre", "projects": "projets", "active": "Actifs", "validation": "Validation", "prototype": "Prototypage", "research": "Recherche", "new": "Nouveau", "archives": "Archives", "others": "Autres", "avg": "Moyen", "over70": "70%+", "table_project": "Projet", "table_progress": "Progression", "table_status": "Statut", "table_desc": "Description", "quickstart1": "NeuralDBG v1.3 — debugger causal PyTorch · PyPI", "quickstart2": "LifeTrack v0.3.2 — habit tracker desktop (Tauri)", "download": "Télécharger (Windows MSI/NSIS)", "source_link": "source", "community_title": "Communauté Discord lambda-Section", "community_text": "Salons par projet, updates factuelles. Lien d’invitation à configurer dans Epingle_Projets.md (clé : discord_invite).", "footer_compiled": "Compilé depuis Epingle_Projets.md", "worlds_over": "Registre des projets — Index des mondes", "worlds_title": "Mondes", "worlds_standfirst": "Chaque section du studio, avec ses projets et son avancement réel.", "ci_title": "Intégration continue", "ci_reached": "Relevé du", "ci_green": "checks verts", "ci_fail": "en échec", "ci_none": "aucun", "no_ci": "repo(s) sans CI (forks, archives)", "section_prefix": "λ-Section", "world_prefix": "Monde S-"}, "en": {"nav_sections": "Sections", "nav_worlds": "Worlds", "nav_blog": "Blog", "nav_github": "GitHub", "filter_placeholder": "Filter by name, status, description...", "lines": "rows", "source": "source: Epingle_Projets.md", "profile": "GitHub profile", "back_registry": "back to registry", "full_registry": "full registry", "worlds": "worlds", "world": "World", "back": "Registry", "projects": "projects", "active": "Active", "validation": "Validation", "prototype": "Prototype", "research": "Research", "new": "New", "archives": "Archived", "others": "Other", "avg": "Average", "over70": "70%+", "table_project": "Project", "table_progress": "Progress", "table_status": "Status", "table_desc": "Description", "quickstart1": "NeuralDBG v1.3 — PyTorch causal debugger · PyPI", "quickstart2": "LifeTrack v0.3.2 — desktop habit tracker (Tauri)", "download": "Download (Windows MSI/NSIS)", "source_link": "source", "community_title": "lambda-Section Discord community", "community_text": "Per-project channels, factual updates. Invite link to configure in Epingle_Projets.md (key: discord_invite).", "footer_compiled": "Compiled from Epingle_Projets.md", "worlds_over": "Project registry — World index", "worlds_title": "Worlds", "worlds_standfirst": "Every studio section, with its projects and real progress.", "ci_title": "Continuous integration", "ci_reached": "Snapshot", "ci_green": "checks green", "ci_fail": "failing", "ci_none": "none", "no_ci": "repo(s) without CI (forks, archives)", "section_prefix": "λ-Section", "world_prefix": "World S-"}};
+(function () {
+  let lang = 'fr';
+  try { lang = localStorage.getItem('kuro-lang') || 'fr'; } catch (e) {}
+  function applyLang(l) {
+    lang = l === 'en' ? 'en' : 'fr';
+    const t = KURO_UI[lang] || KURO_UI.fr;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      const k = el.getAttribute('data-i18n');
+      if (Object.prototype.hasOwnProperty.call(t, k)) el.textContent = t[k];
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
+      const k = el.getAttribute('data-i18n-placeholder');
+      if (Object.prototype.hasOwnProperty.call(t, k)) el.setAttribute('placeholder', t[k]);
+    });
+    document.querySelectorAll('[data-fr][data-en]').forEach(function (el) {
+      const v = el.getAttribute('data-' + lang);
+      if (v !== null) el.textContent = v;
+    });
+    document.querySelectorAll('[data-lang-btn]').forEach(function (b) {
+      const on = b.getAttribute('data-lang-btn') === lang;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (document.body && document.body.dataset.titleFr) {
+      document.title = lang === 'en' && document.body.dataset.titleEn
+        ? document.body.dataset.titleEn : document.body.dataset.titleFr;
+    }
+    try { localStorage.setItem('kuro-lang', lang); } catch (e) {}
+  }
+  window.kuroSetLang = applyLang;
+  window.filterProjects = function (q) {
+    q = (q || '').toLowerCase();
+    document.querySelectorAll('tr[data-search]').forEach(function (r) {
+      r.style.display = r.getAttribute('data-search').indexOf(q) > -1 ? '' : 'none';
+    });
+  };
+  document.addEventListener('click', function (e) {
+    const b = e.target.closest('[data-lang-btn]');
+    if (b) applyLang(b.getAttribute('data-lang-btn'));
+  });
+  applyLang(lang);
+})();
+</script>
+</body></html>
