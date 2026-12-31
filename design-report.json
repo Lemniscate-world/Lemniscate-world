@@ -347,7 +347,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 309,
-    "snippet": "9.6px functional text \"27 · 15%\" (below 11px floor)"
+    "snippet": "9.6px functional text \"27 · 16%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -467,7 +467,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 339,
-    "snippet": "9.6px functional text \"3 · 11%\" (below 11px floor)"
+    "snippet": "9.6px functional text \"3 · 16%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -676,7 +676,27 @@
     "severity": "warning",
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
-    "line": 394,
+    "line": 391,
+    "snippet": "11.84px body text"
+  },
+  {
+    "antipattern": "tiny-text",
+    "name": "Tiny body text",
+    "description": "Body text below 12px is hard to read, especially on high-DPI screens. Use at least 14px for body content, 16px is ideal.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 392,
+    "snippet": "11.84px body text"
+  },
+  {
+    "antipattern": "tiny-text",
+    "name": "Tiny body text",
+    "description": "Body text below 12px is hard to read, especially on high-DPI screens. Use at least 14px for body content, 16px is ideal.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
+    "line": 395,
     "snippet": "11.84px body text"
   },
   {
@@ -837,7 +857,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 438,
-    "snippet": "10.88px functional text \"6%\" (below 11px floor)"
+    "snippet": "10.88px functional text \"20%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1017,7 +1037,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 447,
-    "snippet": "10.88px functional text \"6%\" (below 11px floor)"
+    "snippet": "10.88px functional text \"20%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1197,7 +1217,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 458,
-    "snippet": "10.88px functional text \"40%\" (below 11px floor)"
+    "snippet": "10.88px functional text \"45%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",
@@ -1967,7 +1987,7 @@
     "category": "quality",
     "file": "/home/runner/work/kuro-rules/kuro-rules/lemniscate-world/index.html",
     "line": 602,
-    "snippet": "10.88px functional text \"20%\" (below 11px floor)"
+    "snippet": "10.88px functional text \"35%\" (below 11px floor)"
   },
   {
     "antipattern": "undersized-ui-text",

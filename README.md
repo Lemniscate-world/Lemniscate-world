@@ -32,13 +32,13 @@ Active progress across 15 active sections (74 projects) under **[LambdaSection](
 
 | Section | Domain | Projects |
 |---------|--------|---------|
-| **S-1 User Lambda Enter Real AI** | AI, Réseaux de Neurones | [NeuralDBG](https://github.com/LambdaSection/NeuralDBG) (72%), NeuralDBG-Engine (32%), Neural-Agent (40%), Aladin (40%), [Astral](https://github.com/LambdaSection/Astral) (6%), [DataLint](https://github.com/LambdaSection/DataLint) (20%), [Odin](https://github.com/LambdaSection/Odin) (10%), [NeuroDose](https://github.com/Lemniscate-world/NeuroDose) (40%), [Aquarium](https://github.com/LambdaSection/Aquarium) (5%), Damon (10%), [Metatron](https://github.com/LambdaSection/Metatron) (5%), TokenWise (20%), Prompt2Model (0%), Automatons (6%), Onlook (0%), Verbose (0%), Vault (5%), Neural-Again (0%), Neural-Research (0%), NeuralDSL (0%), NeuralPaper (0%), Metatron-clean (35%), NeuralPrune (2%), github-profile (10%), Oblivion (40%), Haki (0%), KnowledgeOS (20%) |
+| **S-1 User Lambda Enter Real AI** | AI, Réseaux de Neurones | [NeuralDBG](https://github.com/LambdaSection/NeuralDBG) (72%), NeuralDBG-Engine (32%), Neural-Agent (40%), Aladin (40%), [Astral](https://github.com/LambdaSection/Astral) (20%), [DataLint](https://github.com/LambdaSection/DataLint) (20%), [Odin](https://github.com/LambdaSection/Odin) (10%), [NeuroDose](https://github.com/Lemniscate-world/NeuroDose) (40%), [Aquarium](https://github.com/LambdaSection/Aquarium) (5%), Damon (10%), [Metatron](https://github.com/LambdaSection/Metatron) (5%), TokenWise (20%), Prompt2Model (0%), Automatons (20%), Onlook (0%), Verbose (0%), Vault (5%), Neural-Again (0%), Neural-Research (0%), NeuralDSL (0%), NeuralPaper (0%), Metatron-clean (35%), NeuralPrune (2%), github-profile (10%), Oblivion (45%), Haki (0%), KnowledgeOS (20%) |
 | **S-2 Quant-Search** | Trading Algorithmique, Modélisation Mathématique de Marchés | [OpenQuant](https://github.com/Lemniscate-world/OpenQuant) (64%), Console (15%) |
 | **S-3 Hackin Life** | Biohacking, Nootropiques, Sport, Discipline par Biologie | [EchoX](https://github.com/Lemniscate-world/EchoX) (12%), [Flow-Regulator](https://github.com/Lemniscate-world/Flow-Regulator) (5%), [Charmed](https://github.com/Lemniscate-world/Charmed) (15%), Thanatos (0%), [LifeTrack](https://github.com/Lemniscate-world/LifeTrack) (48%), bodydouble (15%), LifeStack (15%) |
 | **S-4 G&S Solutions** | Fintech | [Hermes](https://github.com/Lemniscate-world/Hermes) (25%), G&S Solutions (6%), Iroko (15%), Kapok (15%), FCI (0%), [Epure](https://github.com/Lemniscate-world/Epure) (50%), Forma (55%), DevisPro (10%) |
 | **S-5 Eclipse** | Ingénierie Informatique Aérospatiale | Bad Bunny (0%) |
 | **S-7 Helium Chain** | Blockchain, Crypto, Finance Décentralisée | [Helium](https://github.com/Lemniscate-world/Helium) (33%), GALT-Flatcoin-Concept (15%), POFS (0%) |
-| **S-8 AI8 (Algorithmic Intelligence 8)** | Algorithmes, Structures de Données | [Dissect](https://github.com/Lemniscate-world/Dissect) (20%), BloomDB (15%), Algoritmi (0%) |
+| **S-8 AI8 (Algorithmic Intelligence 8)** | Algorithmes, Structures de Données | [Dissect](https://github.com/Lemniscate-world/Dissect) (35%), BloomDB (15%), Algoritmi (0%) |
 | **S-9 Network Euler** | Gestion d'entreprise, Automatisations, DevOps | [KuroGuardian](https://github.com/Lemniscate-world/KuroGuardian) (8%), lambda-ESN (0%) |
 | **S-11 SaaS X** | Création Automatisée et Rapide avec Gestion de SaaS | SaasX (10%), OpenCMO (0%) |
 | **S-12 Hypatia** | Recherches Avancées en Physique & Mathématiques | [AEther](https://github.com/Lemniscate-world/AEther) (5%), Logical Calculus (0%), Math. Theorization of Linguistics (0%), [Project-Dirac](https://github.com/Lemniscate-world/Project-Dirac) (15%), SOLARIS (5%) |
@@ -89,7 +89,7 @@ Active progress across 15 active sections (74 projects) under **[LambdaSection](
 - **[Charmed](https://github.com/Lemniscate-world/Charmed)** (Biohacking, UX) **[15% - Pivot]**
   Smart Spotify alarm clock ARRETE (viabilite remise en cause). Phase recherche nouveau probleme.
 
-- **[Dissect](https://github.com/Lemniscate-world/Dissect)** (AI Orchestration) **[20% - Actif]**
+- **[Dissect](https://github.com/Lemniscate-world/Dissect)** (AI Orchestration) **[35% - Actif]**
   Audit and visualize AI agent orchestration. Open-source. 9 tests.
 
 ---
@@ -117,24 +117,24 @@ Active progress across 15 active sections (74 projects) under **[LambdaSection](
 # Skills & Computer Languages
 
 <!-- KURO-SKILLS:START -->
-_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-30_
+_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-31_
 
-- **Python** `██████░░░░` **60%** — 17 repo(s) · 59 commits 90j · CI 100% vert
-- **GitHub Actions** 🆕 `████░░░░░░` **35%** — 17 repo(s) · 59 commits 90j · CI 100% vert
-- **TypeScript** `████░░░░░░` **35%** — 5 repo(s) · 2 commits 90j · CI 100% vert
-- **HTML** `██░░░░░░░░` **25%** — 9 repo(s) · 46 commits 90j · CI 100% vert
-- **CSS** `██░░░░░░░░` **25%** — 8 repo(s) · 13 commits 90j · CI 100% vert
-- **Pytest** `██░░░░░░░░` **25%** — 8 repo(s) · 52 commits 90j · CI 100% vert
-- **JavaScript** `██░░░░░░░░` **20%** — 5 repo(s) · 12 commits 90j · CI 100% vert
+- **Python** `██████░░░░` **60%** — 18 repo(s) · 78 commits 90j · CI 67% vert
+- **GitHub Actions** 🆕 `████░░░░░░` **35%** — 18 repo(s) · 78 commits 90j · CI 71% vert
+- **TypeScript** `████░░░░░░` **35%** — 6 repo(s) · 10 commits 90j · CI 50% vert
+- **HTML** `██░░░░░░░░` **25%** — 10 repo(s) · 56 commits 90j · CI 67% vert
+- **Pytest** `██░░░░░░░░` **25%** — 9 repo(s) · 65 commits 90j · CI 67% vert
+- **CSS** `██░░░░░░░░` **20%** — 8 repo(s) · 16 commits 90j · CI 67% vert
+- **JavaScript** `██░░░░░░░░` **20%** — 6 repo(s) · 17 commits 90j · CI 100% vert
+- **PowerShell** `██░░░░░░░░` **20%** — 5 repo(s) · 9 commits 90j · CI 100% vert
 - **PyTorch** `██░░░░░░░░` **20%** — 5 repo(s) · 16 commits 90j · CI 100% vert
-- **PowerShell** `██░░░░░░░░` **20%** — 4 repo(s) · 4 commits 90j · CI 100% vert
+- **Rust** `██░░░░░░░░` **20%** — 5 repo(s) · 8 commits 90j · CI 100% vert
+- **Vite** `██░░░░░░░░` **20%** — 5 repo(s) · 6 commits 90j · CI 100% vert
 - **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 13 commits 90j · CI 100% vert
-- **NumPy** `██░░░░░░░░` **20%** — 3 repo(s) · 42 commits 90j · CI 100% vert
-- **Pandas** `██░░░░░░░░` **20%** — 2 repo(s) · 31 commits 90j · CI 100% vert
-- **SciPy** `██░░░░░░░░` **20%** — 2 repo(s) · 31 commits 90j · CI 100% vert
-- **Rust** `██░░░░░░░░` **15%** — 4 repo(s) · 3 commits 90j · CI 100% vert
-- **Tailwind** `██░░░░░░░░` **15%** — 4 repo(s) · 2 commits 90j · CI 100% vert
-- _+ 17 autres : Vite, React, FastAPI, LangChain, Shell, Transformers, Flask, Next.js, Nginx, Optuna, Plotly, Selenium, Statsmodels, Streamlit, TensorFlow, Vitest, scikit-learn_
+- **FastAPI** `██░░░░░░░░` **20%** — 3 repo(s) · 6 commits 90j
+- **NumPy** `██░░░░░░░░` **15%** — 3 repo(s) · 44 commits 90j · CI 50% vert
+- **React** `██░░░░░░░░` **15%** — 3 repo(s) · 0 commits 90j · CI 100% vert
+- _+ 17 autres : Shell, LangChain, Transformers, Flask, Nginx, Optuna, Plotly, Selenium, Statsmodels, Streamlit, TensorFlow, Vitest, scikit-learn, Tailwind, Pandas, SciPy, Next.js_
 <!-- KURO-SKILLS:END -->
 
 [![My Skills](https://skillicons.dev/icons?i=python,html,tensorflow,git,bash,d3,css,ts,replit,react,qt,pnpm,npm,flask,latex,github,linux,py,regex,svg,ubuntu,twitter,vercel,vscode,windows,md,debian,docker,githubactions,linkedin,obsidian,pytorch,js,haskell,electron,nextjs,c,dart,flutter,vite,r,fastapi,kali,nginx,scala,supabase,tailwind&perline=30)](https://skillicons.dev)
@@ -269,15 +269,15 @@ Always More is coming soon ...
 
 ## Intégration continue — état des repos
 
-Scan du 2026-12-31T09:01:09+00:00 · **42/46 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
+Scan du 2026-12-31T12:32:13+00:00 · **44/50 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
 
 | Repo | CI | Détail |
 |------|----|--------|
+| [LambdaSection/Astral](https://github.com/LambdaSection/Astral/actions) | 🔴 | kuro-rules-compliance |
+| [LambdaSection/Datalint](https://github.com/LambdaSection/Datalint/actions) | 🔴 | CI |
 | [Lemniscate-world/Horcruxe-Labs](https://github.com/Lemniscate-world/Horcruxe-Labs/actions) | 🔴 | research-guardrails, release-please |
 | [Lemniscate-world/kuro-rules](https://github.com/Lemniscate-world/kuro-rules/actions) | 🔴 | release-please |
-| [LambdaSection/Astral](https://github.com/LambdaSection/Astral/actions) | 🟢 | 1 workflow(s) OK |
-| [LambdaSection/Automatons](https://github.com/LambdaSection/Automatons/actions) | 🟢 | 1 workflow(s) OK |
-| [LambdaSection/Datalint](https://github.com/LambdaSection/Datalint/actions) | 🟢 | 7 workflow(s) OK |
+| [LambdaSection/Automatons](https://github.com/LambdaSection/Automatons/actions) | 🟢 | 3 workflow(s) OK |
 | [LambdaSection/Metatron](https://github.com/LambdaSection/Metatron/actions) | 🟢 | 1 workflow(s) OK |
 | [LambdaSection/NeuralDBG](https://github.com/LambdaSection/NeuralDBG/actions) | 🟢 | 15 workflow(s) OK |
 | [LambdaSection/TokenWise](https://github.com/LambdaSection/TokenWise/actions) | 🟢 | 4 workflow(s) OK |

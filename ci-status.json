@@ -1,7 +1,99 @@
 {
-  "generated_at": "2026-12-31T09:01:09+00:00",
+  "generated_at": "2026-12-31T12:32:13+00:00",
   "overall": "red",
   "repos": [
+    {
+      "name": "LambdaSection/Astral",
+      "health": "red",
+      "workflows": [
+        {
+          "name": "kuro-rules-compliance",
+          "status": "completed",
+          "conclusion": "failure",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/Astral/actions/runs/52951406673",
+          "updated_at": "2026-12-31T10:52:41Z"
+        },
+        {
+          "name": "Push on main",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/Astral/actions/runs/52951405496",
+          "updated_at": "2026-12-31T10:53:20Z"
+        },
+        {
+          "name": "Scheduled",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/Astral/actions/runs/52173498427",
+          "updated_at": "2026-12-27T21:24:05Z"
+        }
+      ]
+    },
+    {
+      "name": "LambdaSection/Datalint",
+      "health": "red",
+      "workflows": [
+        {
+          "name": "release-please",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52949684330",
+          "updated_at": "2026-12-31T10:39:58Z"
+        },
+        {
+          "name": "kuro-rules-compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52949684037",
+          "updated_at": "2026-12-31T10:39:55Z"
+        },
+        {
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "failure",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52949684035",
+          "updated_at": "2026-12-31T10:40:27Z"
+        },
+        {
+          "name": "Push on main",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52949683204",
+          "updated_at": "2026-12-31T10:40:40Z"
+        },
+        {
+          "name": "Scheduled",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52819427262",
+          "updated_at": "2026-12-30T19:05:34Z"
+        },
+        {
+          "name": "Publish to PyPI",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52749811698",
+          "updated_at": "2026-12-30T12:27:55Z"
+        },
+        {
+          "name": "Release Please",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52661725030",
+          "updated_at": "2026-12-30T02:19:00Z"
+        }
+      ]
+    },
     {
       "name": "Lemniscate-world/Horcruxe-Labs",
       "health": "red",
@@ -41,8 +133,16 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52935747330",
-          "updated_at": "2026-12-31T09:00:20Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52964994530",
+          "updated_at": "2026-12-31T12:30:56Z"
+        },
+        {
+          "name": "kuro-rules-guard",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52958594364",
+          "updated_at": "2026-12-31T11:44:36Z"
         },
         {
           "name": "Evals",
@@ -99,28 +199,6 @@
           "attempt": 1,
           "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52824143348",
           "updated_at": "2026-12-30T19:31:55Z"
-        },
-        {
-          "name": "Portfolio Daily",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52821076102",
-          "updated_at": "2026-12-30T19:14:08Z"
-        }
-      ]
-    },
-    {
-      "name": "LambdaSection/Astral",
-      "health": "green",
-      "workflows": [
-        {
-          "name": "Scheduled",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/Astral/actions/runs/52173498427",
-          "updated_at": "2026-12-27T21:24:05Z"
         }
       ]
     },
@@ -129,74 +207,28 @@
       "health": "green",
       "workflows": [
         {
-          "name": "Scheduled",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/Automatons/actions/runs/52162562653",
-          "updated_at": "2026-12-27T19:52:47Z"
-        }
-      ]
-    },
-    {
-      "name": "LambdaSection/Datalint",
-      "health": "green",
-      "workflows": [
-        {
-          "name": "Scheduled",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52819427262",
-          "updated_at": "2026-12-30T19:05:34Z"
-        },
-        {
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52750474347",
-          "updated_at": "2026-12-30T12:31:59Z"
-        },
-        {
           "name": "kuro-rules-compliance",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52750474326",
-          "updated_at": "2026-12-30T12:31:31Z"
-        },
-        {
-          "name": "release-please",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52750474310",
-          "updated_at": "2026-12-30T12:31:40Z"
+          "url": "https://github.com/LambdaSection/Automatons/actions/runs/52951419092",
+          "updated_at": "2026-12-31T10:52:31Z"
         },
         {
           "name": "Push on main",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52750473500",
-          "updated_at": "2026-12-30T12:32:14Z"
+          "url": "https://github.com/LambdaSection/Automatons/actions/runs/52951418657",
+          "updated_at": "2026-12-31T10:53:12Z"
         },
         {
-          "name": "Publish to PyPI",
+          "name": "Scheduled",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52749811698",
-          "updated_at": "2026-12-30T12:27:55Z"
-        },
-        {
-          "name": "Release Please",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/Datalint/actions/runs/52661725030",
-          "updated_at": "2026-12-30T02:19:00Z"
+          "url": "https://github.com/LambdaSection/Automatons/actions/runs/52162562653",
+          "updated_at": "2026-12-27T19:52:47Z"
         }
       ]
     },
@@ -345,28 +377,28 @@
       "health": "green",
       "workflows": [
         {
-          "name": "kuro-rules-compliance",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/TokenWise/actions/runs/52647588331",
-          "updated_at": "2026-12-30T00:39:13Z"
-        },
-        {
           "name": "Release Please",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/TokenWise/actions/runs/52647588254",
-          "updated_at": "2026-12-30T00:39:24Z"
+          "url": "https://github.com/LambdaSection/TokenWise/actions/runs/52951700358",
+          "updated_at": "2026-12-31T10:54:52Z"
+        },
+        {
+          "name": "kuro-rules-compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/TokenWise/actions/runs/52951700260",
+          "updated_at": "2026-12-31T10:54:38Z"
         },
         {
           "name": "Push on master",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/TokenWise/actions/runs/52647587188",
-          "updated_at": "2026-12-30T00:40:09Z"
+          "url": "https://github.com/LambdaSection/TokenWise/actions/runs/52951699017",
+          "updated_at": "2026-12-31T10:55:34Z"
         },
         {
           "name": "Scheduled",
@@ -387,16 +419,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52881864274",
-          "updated_at": "2026-12-31T01:53:03Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52935902260",
+          "updated_at": "2026-12-31T09:02:13Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52881863407",
-          "updated_at": "2026-12-31T01:52:43Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52935901552",
+          "updated_at": "2026-12-31T09:01:59Z"
         },
         {
           "name": "Scheduled",
@@ -440,6 +472,18 @@
     "LambdaSection/Sugar"
   ],
   "actions": [
+    {
+      "repo": "LambdaSection/Astral",
+      "workflow": "kuro-rules-compliance",
+      "action": "rerun_triggered",
+      "detail": "relance jobs échoués (run 52951406673, tentative 1)"
+    },
+    {
+      "repo": "LambdaSection/Datalint",
+      "workflow": "CI",
+      "action": "rerun_triggered",
+      "detail": "relance jobs échoués (run 52949684035, tentative 1)"
+    },
     {
       "repo": "Lemniscate-world/Horcruxe-Labs",
       "workflow": "research-guardrails",
