@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:27:25+00:00",
+  "generated_at": "2026-12-31T22:47:47+00:00",
   "overall": "red",
   "repos": [
     {
@@ -133,8 +133,8 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53008174558",
-          "updated_at": "2026-12-31T17:26:18Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53050709120",
+          "updated_at": "2026-12-31T22:46:50Z"
         },
         {
           "name": "Kuro Rules Compliance",
@@ -385,6 +385,14 @@
       "health": "green",
       "workflows": [
         {
+          "name": "Scheduled",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/TokenWise/actions/runs/53045166574",
+          "updated_at": "2026-12-31T22:01:54Z"
+        },
+        {
           "name": "Release Please",
           "status": "completed",
           "conclusion": "success",
@@ -407,14 +415,6 @@
           "attempt": 1,
           "url": "https://github.com/LambdaSection/TokenWise/actions/runs/52951699017",
           "updated_at": "2026-12-31T10:55:34Z"
-        },
-        {
-          "name": "Scheduled",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/TokenWise/actions/runs/51674610464",
-          "updated_at": "2026-12-24T22:02:04Z"
         }
       ]
     },
@@ -423,50 +423,28 @@
       "health": "green",
       "workflows": [
         {
+          "name": "Scheduled",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/53010338594",
+          "updated_at": "2026-12-31T17:42:15Z"
+        },
+        {
           "name": "Push on main",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52965339844",
-          "updated_at": "2026-12-31T12:34:09Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/53008353119",
+          "updated_at": "2026-12-31T17:28:35Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/52965338414",
-          "updated_at": "2026-12-31T12:34:07Z"
-        },
-        {
-          "name": "Scheduled",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/51636568045",
-          "updated_at": "2026-12-24T17:42:12Z"
-        }
-      ]
-    },
-    {
-      "name": "Lemniscate-world/LifeTrack",
-      "health": "green",
-      "workflows": [
-        {
-          "name": "Scheduled",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/LifeTrack/actions/runs/51682850181",
-          "updated_at": "2026-12-24T23:07:40Z"
-        },
-        {
-          "name": "github_actions in /. - Update #1744892384",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/LifeTrack/actions/runs/46698159209",
-          "updated_at": "2026-12-01T17:02:02Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/53008352073",
+          "updated_at": "2026-12-31T17:28:15Z"
         }
       ]
     }
@@ -489,8 +467,8 @@
     {
       "repo": "LambdaSection/Datalint",
       "workflow": "CI",
-      "action": "issue_opened",
-      "detail": "issue #24"
+      "action": "issue_updated",
+      "detail": "issue #24 mise à jour"
     },
     {
       "repo": "Lemniscate-world/Horcruxe-Labs",
