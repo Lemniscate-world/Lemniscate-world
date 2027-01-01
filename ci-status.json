@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:59:34+00:00",
+  "generated_at": "2027-01-01T20:17:19+00:00",
   "overall": "red",
   "repos": [
     {
@@ -133,8 +133,32 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53141732558",
-          "updated_at": "2027-01-01T12:58:22Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53193681521",
+          "updated_at": "2027-01-01T20:16:25Z"
+        },
+        {
+          "name": "Kuro Rules Compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53165884237",
+          "updated_at": "2027-01-01T16:27:28Z"
+        },
+        {
+          "name": "Portfolio Daily",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53155503340",
+          "updated_at": "2027-01-01T15:00:43Z"
+        },
+        {
+          "name": "Quality",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53147534013",
+          "updated_at": "2027-01-01T13:51:01Z"
         },
         {
           "name": "kuro-rules-guard",
@@ -143,30 +167,6 @@
           "attempt": 1,
           "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53135165288",
           "updated_at": "2027-01-01T11:58:16Z"
-        },
-        {
-          "name": "Kuro Rules Compliance",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52995945717",
-          "updated_at": "2026-12-31T16:04:04Z"
-        },
-        {
-          "name": "Portfolio Daily",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52983218124",
-          "updated_at": "2026-12-31T14:38:07Z"
-        },
-        {
-          "name": "Quality",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/52971903234",
-          "updated_at": "2026-12-31T13:20:38Z"
         },
         {
           "name": "Evals",
@@ -255,16 +255,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52995723792",
-          "updated_at": "2026-12-31T16:02:34Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/53165806910",
+          "updated_at": "2027-01-01T16:26:50Z"
         },
         {
           "name": "Validation Pipeline (R108)",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/52977966148",
-          "updated_at": "2026-12-31T14:04:25Z"
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/53153334668",
+          "updated_at": "2027-01-01T14:42:28Z"
         },
         {
           "name": "Security Scans (Bandit, Safety & Trivy)",
@@ -419,16 +419,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/53137145350",
-          "updated_at": "2027-01-01T12:17:25Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/53141951557",
+          "updated_at": "2027-01-01T13:01:06Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/53137144523",
-          "updated_at": "2027-01-01T12:17:08Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/53141950824",
+          "updated_at": "2027-01-01T13:01:03Z"
         },
         {
           "name": "Scheduled",
