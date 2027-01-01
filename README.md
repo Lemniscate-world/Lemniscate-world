@@ -34,7 +34,7 @@ Active progress across 15 active sections (74 projects) under **[LambdaSection](
 |---------|--------|---------|
 | **S-1 User Lambda Enter Real AI** | AI, Réseaux de Neurones | [NeuralDBG](https://github.com/LambdaSection/NeuralDBG) (72%), NeuralDBG-Engine (32%), Neural-Agent (40%), Aladin (40%), [Astral](https://github.com/LambdaSection/Astral) (20%), [DataLint](https://github.com/LambdaSection/DataLint) (20%), [Odin](https://github.com/LambdaSection/Odin) (10%), [NeuroDose](https://github.com/Lemniscate-world/NeuroDose) (40%), [Aquarium](https://github.com/LambdaSection/Aquarium) (5%), Damon (10%), [Metatron](https://github.com/LambdaSection/Metatron) (5%), TokenWise (20%), Prompt2Model (0%), Automatons (20%), Onlook (0%), Verbose (0%), Vault (5%), Neural-Again (0%), Neural-Research (0%), NeuralDSL (0%), NeuralPaper (0%), Metatron-clean (35%), NeuralPrune (2%), github-profile (10%), Oblivion (45%), Haki (0%), KnowledgeOS (20%) |
 | **S-2 Quant-Search** | Trading Algorithmique, Modélisation Mathématique de Marchés | [OpenQuant](https://github.com/Lemniscate-world/OpenQuant) (64%), Console (15%) |
-| **S-3 Hackin Life** | Biohacking, Nootropiques, Sport, Discipline par Biologie | [EchoX](https://github.com/Lemniscate-world/EchoX) (12%), [Flow-Regulator](https://github.com/Lemniscate-world/Flow-Regulator) (5%), [Charmed](https://github.com/Lemniscate-world/Charmed) (15%), Thanatos (0%), [LifeTrack](https://github.com/Lemniscate-world/LifeTrack) (48%), bodydouble (15%), LifeStack (15%) |
+| **S-3 Hackin Life** | Biohacking, Nootropiques, Sport, Discipline par Biologie | [EchoX](https://github.com/Lemniscate-world/EchoX) (12%), [Flow-Regulator](https://github.com/Lemniscate-world/Flow-Regulator) (5%), [Charmed](https://github.com/Lemniscate-world/Charmed) (15%), Thanatos (0%), [LifeTrack](https://github.com/Lemniscate-world/LifeTrack) (53%), bodydouble (15%), LifeStack (15%) |
 | **S-4 G&S Solutions** | Fintech | [Hermes](https://github.com/Lemniscate-world/Hermes) (25%), G&S Solutions (6%), Iroko (15%), Kapok (15%), FCI (0%), [Epure](https://github.com/Lemniscate-world/Epure) (50%), Forma (55%), DevisPro (10%) |
 | **S-5 Eclipse** | Ingénierie Informatique Aérospatiale | Bad Bunny (0%) |
 | **S-7 Helium Chain** | Blockchain, Crypto, Finance Décentralisée | [Helium](https://github.com/Lemniscate-world/Helium) (33%), GALT-Flatcoin-Concept (15%), POFS (0%) |
@@ -83,7 +83,7 @@ Active progress across 15 active sections (74 projects) under **[LambdaSection](
 - **[OpenQuant](https://github.com/Lemniscate-world/OpenQuant)** (Quantitative Finance) **[64% - Actif]**
   Trading quantitatif avec MiroFish (swarm LLM). 18+ fichiers de test, backtest harness + 1-year Gold validation. v0.3.0-kuro.
 
-- **[LifeTrack](https://github.com/Lemniscate-world/LifeTrack)** (Biohacking, Quantified Self) **[48% - Actif]**
+- **[LifeTrack](https://github.com/Lemniscate-world/LifeTrack)** (Biohacking, Quantified Self) **[53% - Actif]**
   Desktop habit tracker (Tauri v2 + React 19). 559 tests, 14 types de donnees, Ollama AI local, 7-location auto-backup, urge surfing. v0.3.2.
 
 - **[Charmed](https://github.com/Lemniscate-world/Charmed)** (Biohacking, UX) **[15% - Pivot]**
@@ -117,23 +117,23 @@ Active progress across 15 active sections (74 projects) under **[LambdaSection](
 # Skills & Computer Languages
 
 <!-- KURO-SKILLS:START -->
-_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2026-12-31_
+_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2027-01-01_
 
 - **Python** `██████░░░░` **60%** — 18 repo(s) · 78 commits 90j · CI 67% vert
-- **GitHub Actions** 🆕 `████░░░░░░` **35%** — 18 repo(s) · 78 commits 90j · CI 71% vert
-- **TypeScript** `████░░░░░░` **35%** — 6 repo(s) · 10 commits 90j · CI 50% vert
-- **HTML** `██░░░░░░░░` **25%** — 10 repo(s) · 56 commits 90j · CI 67% vert
+- **GitHub Actions** 🆕 `████░░░░░░` **35%** — 18 repo(s) · 84 commits 90j · CI 67% vert
+- **TypeScript** `███░░░░░░░` **30%** — 6 repo(s) · 19 commits 90j · CI 0% vert
+- **HTML** `██░░░░░░░░` **25%** — 10 repo(s) · 63 commits 90j · CI 50% vert
 - **Pytest** `██░░░░░░░░` **25%** — 9 repo(s) · 65 commits 90j · CI 67% vert
-- **CSS** `██░░░░░░░░` **20%** — 8 repo(s) · 16 commits 90j · CI 67% vert
-- **JavaScript** `██░░░░░░░░` **20%** — 6 repo(s) · 17 commits 90j · CI 100% vert
-- **PowerShell** `██░░░░░░░░` **20%** — 5 repo(s) · 9 commits 90j · CI 100% vert
-- **PyTorch** `██░░░░░░░░` **20%** — 5 repo(s) · 16 commits 90j · CI 100% vert
-- **Rust** `██░░░░░░░░` **20%** — 5 repo(s) · 8 commits 90j · CI 100% vert
-- **Vite** `██░░░░░░░░` **20%** — 5 repo(s) · 6 commits 90j · CI 100% vert
-- **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 13 commits 90j · CI 100% vert
-- **FastAPI** `██░░░░░░░░` **20%** — 3 repo(s) · 6 commits 90j
-- **NumPy** `██░░░░░░░░` **15%** — 3 repo(s) · 44 commits 90j · CI 50% vert
-- **React** `██░░░░░░░░` **15%** — 3 repo(s) · 0 commits 90j · CI 100% vert
+- **CSS** `██░░░░░░░░` **20%** — 8 repo(s) · 20 commits 90j · CI 50% vert
+- **JavaScript** `██░░░░░░░░` **20%** — 6 repo(s) · 18 commits 90j · CI 100% vert
+- **PowerShell** `██░░░░░░░░` **20%** — 5 repo(s) · 17 commits 90j
+- **PyTorch** `██░░░░░░░░` **20%** — 5 repo(s) · 13 commits 90j · CI 100% vert
+- **Vite** `██░░░░░░░░` **20%** — 5 repo(s) · 15 commits 90j
+- **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 10 commits 90j · CI 100% vert
+- **FastAPI** `██░░░░░░░░` **20%** — 3 repo(s) · 8 commits 90j
+- **Rust** `██░░░░░░░░` **15%** — 5 repo(s) · 17 commits 90j
+- **NumPy** `██░░░░░░░░` **15%** — 3 repo(s) · 41 commits 90j · CI 50% vert
+- **React** `██░░░░░░░░` **15%** — 3 repo(s) · 6 commits 90j
 - _+ 17 autres : Shell, LangChain, Transformers, Flask, Nginx, Optuna, Plotly, Selenium, Statsmodels, Streamlit, TensorFlow, Vitest, scikit-learn, Tailwind, Pandas, SciPy, Next.js_
 <!-- KURO-SKILLS:END -->
 
@@ -269,7 +269,7 @@ Always More is coming soon ...
 
 ## Intégration continue — état des repos
 
-Scan du 2027-01-01T12:16:18+00:00 · **43/49 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
+Scan du 2027-01-01T12:59:34+00:00 · **42/48 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
 
 | Repo | CI | Détail |
 |------|----|--------|
