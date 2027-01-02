@@ -117,22 +117,22 @@ Active progress across 15 active sections (74 projects) under **[LambdaSection](
 # Skills & Computer Languages
 
 <!-- KURO-SKILLS:START -->
-_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2027-01-01_
+_Skills mesurés automatiquement depuis les repos — preuves dans `skills.json` · fenêtre 90 j · relevé 2027-01-02_
 
-- **Python** `██████░░░░` **60%** — 18 repo(s) · 78 commits 90j · CI 67% vert
-- **GitHub Actions** 🆕 `████░░░░░░` **35%** — 18 repo(s) · 84 commits 90j · CI 67% vert
-- **TypeScript** `███░░░░░░░` **30%** — 6 repo(s) · 19 commits 90j · CI 0% vert
-- **HTML** `██░░░░░░░░` **25%** — 10 repo(s) · 63 commits 90j · CI 50% vert
-- **Pytest** `██░░░░░░░░` **25%** — 9 repo(s) · 65 commits 90j · CI 67% vert
-- **CSS** `██░░░░░░░░` **20%** — 8 repo(s) · 20 commits 90j · CI 50% vert
-- **JavaScript** `██░░░░░░░░` **20%** — 6 repo(s) · 18 commits 90j · CI 100% vert
-- **PowerShell** `██░░░░░░░░` **20%** — 5 repo(s) · 17 commits 90j
-- **PyTorch** `██░░░░░░░░` **20%** — 5 repo(s) · 13 commits 90j · CI 100% vert
-- **Vite** `██░░░░░░░░` **20%** — 5 repo(s) · 15 commits 90j
-- **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 10 commits 90j · CI 100% vert
+- **Python** `██████░░░░` **60%** — 18 repo(s) · 70 commits 90j · CI 67% vert
+- **GitHub Actions** 🆕 `████░░░░░░` **35%** — 18 repo(s) · 76 commits 90j · CI 67% vert
+- **TypeScript** `███░░░░░░░` **30%** — 6 repo(s) · 17 commits 90j · CI 0% vert
+- **HTML** `██░░░░░░░░` **25%** — 10 repo(s) · 60 commits 90j · CI 50% vert
+- **Pytest** `██░░░░░░░░` **25%** — 9 repo(s) · 61 commits 90j · CI 67% vert
+- **CSS** `██░░░░░░░░` **20%** — 8 repo(s) · 18 commits 90j · CI 50% vert
+- **JavaScript** `██░░░░░░░░` **20%** — 6 repo(s) · 17 commits 90j · CI 100% vert
+- **PowerShell** `██░░░░░░░░` **20%** — 5 repo(s) · 15 commits 90j
+- **PyTorch** `██░░░░░░░░` **20%** — 5 repo(s) · 12 commits 90j · CI 100% vert
+- **Vite** `██░░░░░░░░` **20%** — 5 repo(s) · 14 commits 90j
+- **Docker** `██░░░░░░░░` **20%** — 3 repo(s) · 9 commits 90j · CI 100% vert
 - **FastAPI** `██░░░░░░░░` **20%** — 3 repo(s) · 8 commits 90j
-- **Rust** `██░░░░░░░░` **15%** — 5 repo(s) · 17 commits 90j
-- **NumPy** `██░░░░░░░░` **15%** — 3 repo(s) · 41 commits 90j · CI 50% vert
+- **Rust** `██░░░░░░░░` **15%** — 5 repo(s) · 15 commits 90j
+- **NumPy** `██░░░░░░░░` **15%** — 3 repo(s) · 40 commits 90j · CI 50% vert
 - **React** `██░░░░░░░░` **15%** — 3 repo(s) · 6 commits 90j
 - _+ 17 autres : Shell, LangChain, Transformers, Flask, Nginx, Optuna, Plotly, Selenium, Statsmodels, Streamlit, TensorFlow, Vitest, scikit-learn, Tailwind, Pandas, SciPy, Next.js_
 <!-- KURO-SKILLS:END -->
@@ -269,7 +269,7 @@ Always More is coming soon ...
 
 ## Intégration continue — état des repos
 
-Scan du 2027-01-02T08:20:08+00:00 · **43/49 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
+Scan du 2027-01-02T11:39:19+00:00 · **45/51 checks verts** · 6 repo(s) sans CI · [Dashboard](https://lemniscate-world.github.io/Lemniscate-world/)
 
 | Repo | CI | Détail |
 |------|----|--------|
@@ -279,7 +279,7 @@ Scan du 2027-01-02T08:20:08+00:00 · **43/49 checks verts** · 6 repo(s) sans CI
 | [Lemniscate-world/kuro-rules](https://github.com/Lemniscate-world/kuro-rules/actions) | 🔴 | release-please |
 | [LambdaSection/Automatons](https://github.com/LambdaSection/Automatons/actions) | 🟢 | 3 workflow(s) OK |
 | [LambdaSection/Metatron](https://github.com/LambdaSection/Metatron/actions) | 🟢 | 1 workflow(s) OK |
-| [LambdaSection/NeuralDBG](https://github.com/LambdaSection/NeuralDBG/actions) | 🟢 | 15 workflow(s) OK |
+| [LambdaSection/NeuralDBG](https://github.com/LambdaSection/NeuralDBG/actions) | 🟢 | 17 workflow(s) OK |
 | [LambdaSection/TokenWise](https://github.com/LambdaSection/TokenWise/actions) | 🟢 | 4 workflow(s) OK |
 | [Lemniscate-world/Lemniscate-world](https://github.com/Lemniscate-world/Lemniscate-world/actions) | 🟢 | 3 workflow(s) OK |
 
