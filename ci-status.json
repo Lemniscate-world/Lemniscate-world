@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:39:19+00:00",
+  "generated_at": "2027-01-02T15:40:00+00:00",
   "overall": "red",
   "repos": [
     {
@@ -133,8 +133,32 @@
           "status": "in_progress",
           "conclusion": null,
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53291973535",
-          "updated_at": "2027-01-02T11:37:57Z"
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53318841109",
+          "updated_at": "2027-01-02T15:39:07Z"
+        },
+        {
+          "name": "Kuro Rules Compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53315474954",
+          "updated_at": "2027-01-02T15:10:39Z"
+        },
+        {
+          "name": "Portfolio Daily",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53306133210",
+          "updated_at": "2027-01-02T13:49:02Z"
+        },
+        {
+          "name": "Quality",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53297443576",
+          "updated_at": "2027-01-02T12:29:29Z"
         },
         {
           "name": "kuro-rules-guard",
@@ -151,30 +175,6 @@
           "attempt": 1,
           "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53270517955",
           "updated_at": "2027-01-02T08:12:50Z"
-        },
-        {
-          "name": "Kuro Rules Compliance",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53165884237",
-          "updated_at": "2027-01-01T16:27:28Z"
-        },
-        {
-          "name": "Portfolio Daily",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53155503340",
-          "updated_at": "2027-01-01T15:00:43Z"
-        },
-        {
-          "name": "Quality",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/kuro-rules/actions/runs/53147534013",
-          "updated_at": "2027-01-01T13:51:01Z"
         },
         {
           "name": "Evals",
@@ -259,6 +259,22 @@
       "health": "green",
       "workflows": [
         {
+          "name": "Kuro Rules Compliance",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/53315339939",
+          "updated_at": "2027-01-02T15:09:33Z"
+        },
+        {
+          "name": "Validation Pipeline (R108)",
+          "status": "completed",
+          "conclusion": "success",
+          "attempt": 1,
+          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/53302352355",
+          "updated_at": "2027-01-02T13:16:04Z"
+        },
+        {
           "name": "Code Quality: Scheduled",
           "status": "completed",
           "conclusion": "success",
@@ -273,22 +289,6 @@
           "attempt": 1,
           "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/53274784672",
           "updated_at": "2027-01-02T08:54:17Z"
-        },
-        {
-          "name": "Kuro Rules Compliance",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/53165806910",
-          "updated_at": "2027-01-01T16:26:50Z"
-        },
-        {
-          "name": "Validation Pipeline (R108)",
-          "status": "completed",
-          "conclusion": "success",
-          "attempt": 1,
-          "url": "https://github.com/LambdaSection/NeuralDBG/actions/runs/53153334668",
-          "updated_at": "2027-01-01T14:42:28Z"
         },
         {
           "name": "Security Scans (Bandit, Safety & Trivy)",
@@ -443,16 +443,16 @@
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/53271451532",
-          "updated_at": "2027-01-02T08:21:02Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/53292208936",
+          "updated_at": "2027-01-02T11:41:11Z"
         },
         {
           "name": "pages build and deployment",
           "status": "completed",
           "conclusion": "success",
           "attempt": 1,
-          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/53271450824",
-          "updated_at": "2027-01-02T08:21:14Z"
+          "url": "https://github.com/Lemniscate-world/Lemniscate-world/actions/runs/53292207576",
+          "updated_at": "2027-01-02T11:40:54Z"
         },
         {
           "name": "Scheduled",
